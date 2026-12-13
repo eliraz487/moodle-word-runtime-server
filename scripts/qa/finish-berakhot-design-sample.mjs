@@ -1,0 +1,42 @@
+import fs from "node:fs";
+import path from "node:path";
+import assert from "node:assert/strict";
+import { JSDOM } from "jsdom";
+import { createToshbaTemplateSettings } from "../../src/word-lesson/template-settings/defaults.ts";
+import { buildModuleArtifactsFromParsedLesson } from "../../src/word-lesson/lessonModuleArtifacts.ts";
+import { contextForMoodle, readForm, serialize, fields } from "./audit-berakhot-review.mjs";
+
+assert.ok(process.argv.includes("--apply"));
+const origin = process.env.MOODLE_ORIGIN; assert.ok(origin);
+const root = path.resolve("output/qa/live/berakhot-design-sample-2026-10-12");
+const result = JSON.parse(fs.readFileSync(path.join(root,"live/sync.json")));
+assert.ok(result.worksheetCreatedFromTemplate && result.cmid === "1851632");
+const list = JSON.parse(fs.readFileSync(path.join(root,"live/questions.json")));
+const target = list.questions.find(q => q.questionName.includes("סימון מילים")); assert.ok(target);
+const text = "סמנו את שם הברכה במשפט.\nלפני אכילת תפוח מברכים בורא פרי העץ.";
+const style = { bold:false, italic:false, rtl:true, strike:false, color:null, font:null, highlight:null, shading:null, size:null, underline:null };
+const lesson = { meta:{unitName:"ברכות",lessonName:"דוגמה",lessonNumber:"0",cluster:null,pair:null,lessonType:null},pages:[{pageNumber:12,pageTitle:null,contentBlocks:[],questions:[{questionNumber:17,questionType:"סימון מילים",questionText:text,sourceLink:null,parsed:{markedWords:["בורא פרי העץ"]},raw:{tableIndex:-1,rowIndex:-1,cellsText:[],paragraphs:text.split("\n").map(text=>({text,isListItem:false,runs:[{text,style}]}))}}]}]};
+const artifact = buildModuleArtifactsFromParsedLesson(lesson,{designProfile:"toshba",templateSettings:createToshbaTemplateSettings(),includeCategoryHeader:false,contentPlacementMode:"sourcePages"});
+const x = new JSDOM(artifact.moduleXml,{contentType:"text/xml"}).window.document;
+const prompt = x.querySelector("questiontext text").textContent;
+const introduction = new JSDOM(x.querySelector("introduction").textContent).window.document;
+const number = [...introduction.querySelectorAll("strong")].find(e=>/^\d+\.$/.test(e.textContent.trim()));
+assert.ok(number);number.textContent="17.";
+assert.ok(!prompt.includes("סמנו את שם") && prompt.includes("[בורא פרי העץ]"));
+const c=await contextForMoodle();
+try{
+ const url=`${origin}/question/bank/editquestion/question.php?cmid=${result.cmid}&id=${target.questionId}&returnurl=${encodeURIComponent(`/mod/moeworksheets/edit.php?cmid=${result.cmid}`)}`;
+ const form=await readForm(c,url);assert.equal(form.querySelector("[name='name']").value,target.questionName);
+ const before=fields(form);fs.writeFileSync(path.join(root,"live/wordselect-before.json"),JSON.stringify(before,null,2));
+ const data=serialize(form);data.set("questiontext[text]",prompt);data.set("introduction[text]",introduction.body.innerHTML);
+ const response=await c.post(form.action,{headers:{"content-type":"application/x-www-form-urlencoded"},data:data.toString()});assert.ok(response.ok() && new URL(response.url()).origin===origin);
+ const editor=await c.get(`${origin}/mod/moeworksheets/edit.php?cmid=${result.cmid}`);const ed=new JSDOM(await editor.text(),{url:editor.url()}).window.document;
+ const row=[...ed.querySelectorAll("li.slot")].find(e=>e.querySelector(".questionname")?.textContent.trim()===target.questionName);
+ assert.ok(row);const updated=await readForm(c,row.querySelector(".activityinstance a").href);
+ const after=fields(updated);fs.writeFileSync(path.join(root,"live/wordselect-after.json"),JSON.stringify(after,null,2));
+ const map=fs=>Object.fromEntries(fs.filter(f=>!["questiontext[text]","introduction[text]"].includes(f.name)).map(f=>[f.name,f.checked??f.value]));
+ assert.deepEqual(map(after),map(before));
+ assert.ok(updated.querySelector("[name='introduction[text]']").value.includes("סמנו את שם"));
+ assert.ok(!updated.querySelector("[name='questiontext[text]']").value.includes("סמנו את שם"));
+ console.log(JSON.stringify({cmid:result.cmid,instructionSeparated:true,oldQuestionId:target.questionId,newQuestionId:new URL(row.querySelector(".activityinstance a").href).searchParams.get("id")}));
+}finally{await c.dispose();}

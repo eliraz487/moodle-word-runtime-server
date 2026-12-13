@@ -1,0 +1,1642 @@
+{
+  "schemaVersion": 1,
+  "project": "word-automation-server",
+  "sourceBaseCommit": "015055f22cd702ace1fb281ff65fc24ea59b6315",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "size": 73,
+      "sha256": "0d306451ece11f95e14d5c6427e7e1c0a952b753e5b3fe97ee3483f091f583a9"
+    },
+    {
+      "path": ".env.example",
+      "size": 1250,
+      "sha256": "f666747e40efa855cfab8735a1d4343a378863a9cbb0935fe80e64180d2f3c1e"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 186,
+      "sha256": "8a45a73f301bb47c4e3468e326c5cef6f3a0ceb210d2d489a85823a8f2c74d10"
+    },
+    {
+      "path": ".gitignore",
+      "size": 85,
+      "sha256": "890ba2ab1832d4a179ca30ba0a8a3f0bc22c0066c78a94ff0110fb9f19e1ad7c"
+    },
+    {
+      "path": "Dockerfile",
+      "size": 178,
+      "sha256": "ba9f1c08d5c050b9542bf1bc81e532196b76ea724b9d053e4b7abd563db8c460"
+    },
+    {
+      "path": "Dockerfile.cloud",
+      "size": 1170,
+      "sha256": "d9a867555bbeecbbd542756d9a66a89b79ba3c6bb0ae47a81496b22be2b2195b"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 143571,
+      "sha256": "99fd4f5cbee39c8ade24652799b9068aed60d0074f626ce6721c4bd3e0a10d76"
+    },
+    {
+      "path": "package.json",
+      "size": 3473,
+      "sha256": "c3f03a946bfe48c2403bd7f6039a0532421cb229db3dba80a76ec08a23fa521a"
+    },
+    {
+      "path": "scripts/dev/build-new-template-user-guide-docx.mjs",
+      "size": 15121,
+      "sha256": "0f2bae4f4c2185321bea25e10834d82589d240d65f2cf495166074d4b8f9b1b9"
+    },
+    {
+      "path": "scripts/dev/trace-word-docx-example.ts",
+      "size": 4811,
+      "sha256": "fbe658532e98819c66f6bbc3e7b1e26feb9770d1662dc8750d1f16cca7ba97c7"
+    },
+    {
+      "path": "scripts/qa/add-halachah-summary-anchor.mjs",
+      "size": 1671,
+      "sha256": "9c808fcc661cbe6ef3057fcee29d22a94158c3b34e7278eeb8336ce376851f08"
+    },
+    {
+      "path": "scripts/qa/align-halachah-final-qa.mjs",
+      "size": 6445,
+      "sha256": "6fec906765dea298f4eabfc2f7eaa35e73a5a940c0f97e60c63488166f0cc6b5"
+    },
+    {
+      "path": "scripts/qa/align-halachah-question-instructions.mjs",
+      "size": 3962,
+      "sha256": "01b8e096a38f6dff18f53c755c5072972f56763ea4d0af710e020cc552faf157"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-answer-tables.mjs",
+      "size": 6821,
+      "sha256": "a9d39387e06a0a9d364c9d5c88dc06a8831db648c32ec804b6bec279e77b3332"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-lesson-6-opening-video.mjs",
+      "size": 8477,
+      "sha256": "dd057542a0a3c1e9fb4d47c16a71a10ee175b9bf141ecd1a8e2eabf276cde67c"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-lesson-6-review.mjs",
+      "size": 16115,
+      "sha256": "bb6d42e18582f768e872488ec0c51d8803f590be9bf430e0ebacbd85aa6a6de2"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-lessons-1-3-corrections.mjs",
+      "size": 24719,
+      "sha256": "da0a702e8d1a7d70c8921756dfbd36247b2c3e851b842e006aaad078304abd5f"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-lessons-4-5-corrections.mjs",
+      "size": 28620,
+      "sha256": "f6be6f469213709ef8924375c0f38db0d93f9efb1fb51434153f9e31dec69511"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-review.mjs",
+      "size": 24377,
+      "sha256": "6208e6f524aa9d00188eb72ea7872ab4c40cde8de05f6ff6430bb774c15cbfb7"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-source-template-course-fixes.mjs",
+      "size": 8526,
+      "sha256": "d986294cc3f20708e9bba01950792cf8e04c7173dc63337b341c42ffbe468ac0"
+    },
+    {
+      "path": "scripts/qa/apply-berakhot-worksheet-settings.mjs",
+      "size": 13640,
+      "sha256": "78bfc647591948dbfc7fd346927a19c8581378c631c7d66e2d43e03401831c21"
+    },
+    {
+      "path": "scripts/qa/apply-ezra-bible-profile-live.mjs",
+      "size": 13267,
+      "sha256": "9cc96d499e06ef46f4395b3339b3cf8e27d7a9494cd850ba364d8852f912aedd"
+    },
+    {
+      "path": "scripts/qa/apply-halachah-approved-keys.mjs",
+      "size": 12332,
+      "sha256": "cbaa5bc2ae6ed7db7b75c68b57782f4d381096cac73efc0e34c0d5d8a370649f"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-answer-templates.mjs",
+      "size": 2638,
+      "sha256": "72a8f6cc18ac243c9bef1c8c5cb95e582016e6071759ed1992025ed76c582f25"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-lesson-6-review.mjs",
+      "size": 3319,
+      "sha256": "a6813db942a75f77276ecf8020889421e988c5d7d8afe81eeadc9fae28a0bad4"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-lesson2-september17.mjs",
+      "size": 3796,
+      "sha256": "2254730f104186a2e333639473809dda0a16b1415c96bc3e1d6baf0cc4138c2f"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-pedagogy.mjs",
+      "size": 10258,
+      "sha256": "d98adfcd1ded3e2cb5c255749182c265fb4c1b5fc522d310e7b06d2f0f61b7e3"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-review.mjs",
+      "size": 6137,
+      "sha256": "38d80da9ba1d587f625220e74e6e2fe324c85180ddbf426ca51d983b18be7566"
+    },
+    {
+      "path": "scripts/qa/audit-berakhot-source-template.mjs",
+      "size": 12779,
+      "sha256": "3f42ab57485cafc25e7377b123a7c9cc7767a79713b43c88de733c9aa1ceffd1"
+    },
+    {
+      "path": "scripts/qa/audit-ezra-bible-profile.mjs",
+      "size": 6218,
+      "sha256": "450a052765f946c1baf264a7b99f746170bfce548dad666b6745bf804f81aef5"
+    },
+    {
+      "path": "scripts/qa/audit-fix-hemed-course-corrections.mjs",
+      "size": 27520,
+      "sha256": "645754b4f9ffdbaf61023f60014924aeda751eb8eff72a1a30557ac9834d7f3a"
+    },
+    {
+      "path": "scripts/qa/audit-gemara-bava-batra-pedagogy-ux.mjs",
+      "size": 25769,
+      "sha256": "539064ea94f0474e476d1b6265be2b010f453280ba161ea78ba975e791afc27e"
+    },
+    {
+      "path": "scripts/qa/audit-halachah-activities.mjs",
+      "size": 4002,
+      "sha256": "738e8ca6b7caaae9723262a060ed6806bb5828fb3d0c10d533d16755292e4664"
+    },
+    {
+      "path": "scripts/qa/audit-halachah-answer-keys.mjs",
+      "size": 2560,
+      "sha256": "b4ef069bb62ee50b776304c5975212e7d2d0d764b766a20a25a3dcbbfe24b6f2"
+    },
+    {
+      "path": "scripts/qa/audit-halachah-native-answers.mjs",
+      "size": 3197,
+      "sha256": "60fbb0b6022f8a91c4005345b87b90609de9d114cfe52c6612f96dda6fe7fd04"
+    },
+    {
+      "path": "scripts/qa/audit-halachah-prepared.mjs",
+      "size": 5381,
+      "sha256": "b28b316c49934332d4c34aa5050e5db24e1290ab4e392c40932358af043809b6"
+    },
+    {
+      "path": "scripts/qa/audit-halachah-source-images.mjs",
+      "size": 2360,
+      "sha256": "dfc6d8de178293aa3b7d7930c1bc1275d7dd4a54a16d7431df12098a9e49b653"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-course-question-context.mjs",
+      "size": 10735,
+      "sha256": "2a7c9c01ea74288a0e8188a300bd04e9c4381e8f163c6c9b1f66291b18680b00"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-course-question-edit-prompts.mjs",
+      "size": 7132,
+      "sha256": "5ca4dc78df54f1b2ae6d2bc9e8571ef61321ae23f8c0798b58ec4841df8377e4"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-course-question-prompts.mjs",
+      "size": 9687,
+      "sha256": "301d6610b879f3eaa70204b3760a16527494f8de10dc1ce76a7eef6aa0bedc6e"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-course-video-content.mjs",
+      "size": 12070,
+      "sha256": "3bcb4f0dc669669fdf5ba98ad116c5b5db0768b2a865fdf4f62683c0a90d89a5"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-protected-grade-categories.mjs",
+      "size": 5848,
+      "sha256": "9c958bf657a0e198248d92cfc8cc7390a801527a9266ff35d22437fd25fc6cf4"
+    },
+    {
+      "path": "scripts/qa/audit-hemed-question-prompts-against-classe.mjs",
+      "size": 9468,
+      "sha256": "a54efebb03722a1845b4aa4bbc2f91bda500b0485aaf56be3c9914c898d6188f"
+    },
+    {
+      "path": "scripts/qa/audit-literature-question-presentation-live.mjs",
+      "size": 6557,
+      "sha256": "ec997ab3c2d38abf20772990c61d181219022dbdd898f32ce134ca2219016696"
+    },
+    {
+      "path": "scripts/qa/audit-live-question-prompt-separation.mjs",
+      "size": 4219,
+      "sha256": "76fb5cc51bbccae4b2ead552476fddb9afa536c02e84d283df8e2501d454ce0f"
+    },
+    {
+      "path": "scripts/qa/audit-question-prompt-answer-leakage.mjs",
+      "size": 6623,
+      "sha256": "70060953b914c2b63ca0cd998a76474bd650ef4d739e48cfd02ade8be8375c36"
+    },
+    {
+      "path": "scripts/qa/audit-rendered-word-previews.mjs",
+      "size": 11184,
+      "sha256": "25c00b5c61f643ed7cbb7c15d5e4f080650e41764e4b5e61bd25f3ea8ce9ef6d"
+    },
+    {
+      "path": "scripts/qa/audit-tefila-torah-content-integrity.mjs",
+      "size": 8336,
+      "sha256": "30249b6136678f6bc59c318097f8ecf09e25c56679e0e97c59009b62889f9b0a"
+    },
+    {
+      "path": "scripts/qa/audit-word-docx-directory.mjs",
+      "size": 18240,
+      "sha256": "d49d612ca08f1f56c2dc37d30bcdfa31d259206ecafa73d89479845730689c94"
+    },
+    {
+      "path": "scripts/qa/backup-moodle-section.mjs",
+      "size": 6308,
+      "sha256": "c97f558c4c9f308d1bf01dcef7132b3ff9d19f59418706b29a4839bcc4d95cb6"
+    },
+    {
+      "path": "scripts/qa/berakhot-table-editor-height.mjs",
+      "size": 17473,
+      "sha256": "45dd13ef946c56f09e9be9ed26757e8bbe985359a354a71dae2bda3b0f538de9"
+    },
+    {
+      "path": "scripts/qa/capture-gemara-teacher-guide-redesign.mjs",
+      "size": 1531,
+      "sha256": "a3823658ac40b9f7cf778f781c23deb6715607005162e687450df4d2ce4ecc21"
+    },
+    {
+      "path": "scripts/qa/capture-live-moodle-question.mjs",
+      "size": 2440,
+      "sha256": "9f2fd602bb43047abc5e1ae578b70fc0c13108e11cbbd83fe415ed38b3d40e5f"
+    },
+    {
+      "path": "scripts/qa/capture-stitch-glishat-ruach-reference.mjs",
+      "size": 7986,
+      "sha256": "0dcabe4da6d49e554f36a574c9cd1a6045a88d841f13eb6934987d3170448b5d"
+    },
+    {
+      "path": "scripts/qa/check-halachah-core-reader.mjs",
+      "size": 1631,
+      "sha256": "0dd4672b15f8ff5cf2eadbc98dd3f193a0bd87f13500195edf3470a5eeaffc10"
+    },
+    {
+      "path": "scripts/qa/check-prepared-unit.mjs",
+      "size": 4713,
+      "sha256": "42be1db4fc0e9c8a8539fe4506462a15deb63612d653c7e7d8f306a18a9235fc"
+    },
+    {
+      "path": "scripts/qa/companion-source-contract.mjs",
+      "size": 14474,
+      "sha256": "9223d6fa5df70999587e2656e7057926ca3c305fb62f4b4064aac6a365a14397"
+    },
+    {
+      "path": "scripts/qa/content-block-composition-contract.mjs",
+      "size": 3051,
+      "sha256": "1c07e8d6b0a282268af39ac193806380c01b521a8a04dbf7a34c05066385c556"
+    },
+    {
+      "path": "scripts/qa/create-gemara-unit-sections.mjs",
+      "size": 9150,
+      "sha256": "d187f46f533228e642322b090b1c40a2a70f359d527fafacc72f8c04b4c475dd"
+    },
+    {
+      "path": "scripts/qa/delete-moodle-cluster-topics.mjs",
+      "size": 11725,
+      "sha256": "4d23fa5240f687ce6612b01f0ac41e7dafe6873dbd65d97f880b6821bf00f9ba"
+    },
+    {
+      "path": "scripts/qa/delete-moodle-cmids.mjs",
+      "size": 7334,
+      "sha256": "55a9c03369bbc8bf6655164a95f2b2959d4388d0b0d8cfeafb43237842b8017e"
+    },
+    {
+      "path": "scripts/qa/delete-unused-berakhot-questions-october12.mjs",
+      "size": 6848,
+      "sha256": "45b3c39c412b25a44c4310b32bce8d0517f77b26ebc50ade6a0a736f6a6915de"
+    },
+    {
+      "path": "scripts/qa/diagnostics-browser.mjs",
+      "size": 2867,
+      "sha256": "ca1ff4802c7700a3abc18b332a8416b0491f49c17bd00e09a1220a516c281771"
+    },
+    {
+      "path": "scripts/qa/diagnostics-contract.mjs",
+      "size": 4283,
+      "sha256": "dc462f0f0d520401dd086d63df3d585c4de41af1448b4d9bdbc30d8e16d9c7fc"
+    },
+    {
+      "path": "scripts/qa/finalize-halachah-audit.mjs",
+      "size": 4030,
+      "sha256": "9001292c2c496a0adad8c0da094b4b1f0aed8fb1db1308c776e5fc89bd7fe499"
+    },
+    {
+      "path": "scripts/qa/finalize-israel-mitzvot.mjs",
+      "size": 7692,
+      "sha256": "21ca6c5258d672e4317557e7bdbf539e817ed2e07ff85c0b30af00cb4fa7326c"
+    },
+    {
+      "path": "scripts/qa/finalize-tefila-torah-audit.mjs",
+      "size": 4791,
+      "sha256": "51208cc660a7d9fbfb895dd78e5e0af47a18af082326291a388773a7807ee4d1"
+    },
+    {
+      "path": "scripts/qa/finish-berakhot-design-sample.mjs",
+      "size": 4304,
+      "sha256": "fac39e2abdcf6225839ed2792682fe5b128f836f1038adf7d34bcb2cfd7e2bf9"
+    },
+    {
+      "path": "scripts/qa/finish-hemed-grade-categories-bulk.mjs",
+      "size": 10944,
+      "sha256": "8d0842d305a4bdfe1b50e8db9fa4aacb9bc6b552cc1e1da6054397d0dc539a47"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-cross-lesson-september22.mjs",
+      "size": 12250,
+      "sha256": "5157eb5da3838747bc9b9e1cbeb4e7540700c66567b6acf8e4cc927b7de49763"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-lesson2-september17.mjs",
+      "size": 6805,
+      "sha256": "5ba31146bcdc0698d590ab167dfff73520fe081a03f2ef58d012830ec03a4b86"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-mishna-underlines.mjs",
+      "size": 2956,
+      "sha256": "95b1261da7e8461f2908a5fb679051bc93a98774f2532585e90b0ae4b24d468a"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-moe-marker.mjs",
+      "size": 14923,
+      "sha256": "d65d5603c3e9de463f08fc39c5122391197032f84ebc2f0b9b1b6f43f68e1c52"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-remaining-matching.mjs",
+      "size": 6382,
+      "sha256": "499dbe4df714d6d4c136c6184a60c95b59f2b8d57dfb372d3accc4f139d30fd5"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-response-template-editor.mjs",
+      "size": 1815,
+      "sha256": "1816032a351dc8668148e71c67ea030e9c44759eebd23c1f26265154221eb183"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-single-truefalse.mjs",
+      "size": 7978,
+      "sha256": "2108f6a26b9a14de31b4f1ffd40272f988fa755cedcd72b2f2ed700256965bce"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-slides-september22.mjs",
+      "size": 16784,
+      "sha256": "46da762dd969e36dfbe40287016b5f3fb39a7e1f267fa05f158a8ad27659ed5d"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-slides-structure-september22.mjs",
+      "size": 4502,
+      "sha256": "59b44b04055a4c2420f18a15dbbec4f16eaf287bc28f450519ca04611c3387ed"
+    },
+    {
+      "path": "scripts/qa/fix-berakhot-two-question-tries.mjs",
+      "size": 8739,
+      "sha256": "c09dbf31d768fd96b48371642817e599b9b3a9d6e463a5af8743f6699d30ff31"
+    },
+    {
+      "path": "scripts/qa/fix-cluster-b-teacher-guide-source-lists.mjs",
+      "size": 26551,
+      "sha256": "5e4967d43ca7e2fdb319e480e4b65bffedff48c1fa1973a42377a0ae9833e717"
+    },
+    {
+      "path": "scripts/qa/fix-ezra-live-bible-design-and-answer-leaks.mjs",
+      "size": 47280,
+      "sha256": "39c75ab7de6175e75755660e0884f2918ea31dc71ffedd34a52463c24bb68ba9"
+    },
+    {
+      "path": "scripts/qa/fix-ezra-teacher-answer-templates.mjs",
+      "size": 16295,
+      "sha256": "0e356b16008337bab79dba4bb4851cbeab62da6d927ea83d78883d839a1af12a"
+    },
+    {
+      "path": "scripts/qa/fix-hemed-course-grade-categories.mjs",
+      "size": 22371,
+      "sha256": "568c7dc86b4efd16d40a2970050d089317a047d851e5317ded75b7a58f617703"
+    },
+    {
+      "path": "scripts/qa/fix-hemed-course-reflection-structure.mjs",
+      "size": 41063,
+      "sha256": "117c730f8fa454b3bee6b04cf809fe4011b478eb2b9ae46caee9a737446c0c34"
+    },
+    {
+      "path": "scripts/qa/fix-hemed-course-video-content.mjs",
+      "size": 20790,
+      "sha256": "9cb20d06aec604a13f1376e664f7df83b475830229ac835e28a5bd9deb8c31f4"
+    },
+    {
+      "path": "scripts/qa/fix-hemed-question-prompts-from-classe.mjs",
+      "size": 16728,
+      "sha256": "1541a49450e17edd01964cab5899d609d593d5a40b31a9f6bcca6db85b50b168"
+    },
+    {
+      "path": "scripts/qa/fix-literature-question-presentation-live.mjs",
+      "size": 12003,
+      "sha256": "1ec7c8343b7063c78c5a9148e8427a40468b3cd8baebf533b1794815a04cb405"
+    },
+    {
+      "path": "scripts/qa/fix-moodle-default-question-categories.mjs",
+      "size": 19399,
+      "sha256": "38ac8d12535fc8d84b5b816efb891b39ee861bf11e2ab546ff1b6163869b528a"
+    },
+    {
+      "path": "scripts/qa/fix-moodle-worksheet-content-assignments.mjs",
+      "size": 22111,
+      "sha256": "b650344eeb8ff02c2ba31c434be6315db32795b432a3d0b5836fc91fa58cf98c"
+    },
+    {
+      "path": "scripts/qa/fix-moodle-worksheet-equal-question-marks.mjs",
+      "size": 13259,
+      "sha256": "a159c9784af01834a0ef17a209c733a31a02f107052683f652ac197757a49c01"
+    },
+    {
+      "path": "scripts/qa/fix-moodle-worksheet-first-page-content-links.mjs",
+      "size": 26727,
+      "sha256": "1d2c217e19bb7566ce3713b02c04756200437f9691c0c7231b576dd079662efd"
+    },
+    {
+      "path": "scripts/qa/fix-moodle-worksheet-page-alignment.mjs",
+      "size": 30273,
+      "sha256": "c5e753d72595ca52e6b3528a4ca13ff67f0ed60b6ad1ce424aa7e370dd2db546"
+    },
+    {
+      "path": "scripts/qa/fix-shachyanim-teacher-guide-layout.mjs",
+      "size": 20331,
+      "sha256": "d7d5e0d5fb980090afb66875b565dd433fea55463f512b7505ef6ad97b9aac8a"
+    },
+    {
+      "path": "scripts/qa/fix-tzedaka-long-matching-layout.mjs",
+      "size": 7634,
+      "sha256": "19dee2993d331b84b5c6b647bdc6d537d4878272b0f5fa52a9ad5d9707d1e933"
+    },
+    {
+      "path": "scripts/qa/fixtures/cluster-c-ki-harehov-question-overrides.json",
+      "size": 649,
+      "sha256": "68823441ccadc7615e91b8defa0bce5b264ee289c3ab9e992fb6c07e79b579cc"
+    },
+    {
+      "path": "scripts/qa/halacha-ai-topic-images.mjs",
+      "size": 13572,
+      "sha256": "4a19e7a94b6e9ef74872bc04e97b28ec9a24d9670147f887033a2e9624c46a73"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-apply.mjs",
+      "size": 14823,
+      "sha256": "1bc6f005c38030a5f8d1fa296dee9a5eb2bfb246b1564cb48febc01a850f0285"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-functional.mjs",
+      "size": 4234,
+      "sha256": "e7f4047df84067f01031f68685656e6208a0db655cac1604de804352038db588"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-plan.mjs",
+      "size": 14634,
+      "sha256": "feefba5069709017d52e068b2d19a1a4212dbdde0861baaee2c550aee8a3fb55"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-review.mjs",
+      "size": 6568,
+      "sha256": "07c528ea6f8bbcef3743f1718fdb199168cb551cd854c20cc33b34ab0c74d4ff"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-verify.mjs",
+      "size": 6666,
+      "sha256": "551e235a3ff214e00fdf0e738ab3d5bc176fd3e9d4a264ab2557b396ff87671f"
+    },
+    {
+      "path": "scripts/qa/halacha-lesson-1-visual.mjs",
+      "size": 4717,
+      "sha256": "e44c82e7e668584d13c8ec27e12faf29b1a9f4c6035ac043bd56b9ecf982410c"
+    },
+    {
+      "path": "scripts/qa/halacha-template-contract.mjs",
+      "size": 12333,
+      "sha256": "c4dcd9ca96e41373e2fae123cc52d3d878c68cf060ff8f6831b045c7ffd05cf0"
+    },
+    {
+      "path": "scripts/qa/halachah-approved-answer-keys.mjs",
+      "size": 2350,
+      "sha256": "b2d499b0c0005817405c5ae5ad36b348ff030627979e4ab0c0c9afb844b637bd"
+    },
+    {
+      "path": "scripts/qa/human-dignity-contract.mjs",
+      "size": 3480,
+      "sha256": "546f7b54934434b593844479988210545a0e3bd06376a86199442b047a637d73"
+    },
+    {
+      "path": "scripts/qa/human-dignity-exam-settings.mjs",
+      "size": 1951,
+      "sha256": "2a7a351e3b5917f0f4a529127123528c29548bf780f8bbe7326bd59279effd5c"
+    },
+    {
+      "path": "scripts/qa/human-dignity-fit-tables.mjs",
+      "size": 3214,
+      "sha256": "aad7fe00b30e6888fb65af00d4041cd23ae46358776829b2589bd25b84b7ecc7"
+    },
+    {
+      "path": "scripts/qa/human-dignity-prepare.mjs",
+      "size": 12799,
+      "sha256": "a236378f07149223e9b9757e4b9810f557e934a9383af7e2dbf7720a53c6e190"
+    },
+    {
+      "path": "scripts/qa/human-dignity-publish.mjs",
+      "size": 20595,
+      "sha256": "046029c413bab0585b028840c89ea3cb97953638e4e53b3199a4350eeab64882"
+    },
+    {
+      "path": "scripts/qa/human-dignity-refine.mjs",
+      "size": 2596,
+      "sha256": "bd91d27b92034a5295ee9b67ca9268e56dfd5273f5177646466da5548090d9b5"
+    },
+    {
+      "path": "scripts/qa/human-dignity-render.mjs",
+      "size": 10531,
+      "sha256": "ab59e6fd65c67d5766a2c77bb0800dcb7b3523932a1adf521a6d6e205e882749"
+    },
+    {
+      "path": "scripts/qa/human-dignity-verify.mjs",
+      "size": 19835,
+      "sha256": "c6f8bc5f249461769fa96ccccb72e00526912b8b27a733337864f6fe9d2eb076"
+    },
+    {
+      "path": "scripts/qa/inspect-drive-unit.mjs",
+      "size": 3392,
+      "sha256": "a1226f47c132b96feb40853e5c9e4161acf29619b6129960bb4b4b7692f55a16"
+    },
+    {
+      "path": "scripts/qa/inspect-halachah-lessons.mjs",
+      "size": 3319,
+      "sha256": "6714dc35fb63cdb9e4ec25a9eb2c6a65fdeb329d5bd555004f8f0668ddef3101"
+    },
+    {
+      "path": "scripts/qa/inspect-hemed-grade-tree-forms.mjs",
+      "size": 2555,
+      "sha256": "985b8dc1158710c0caabf0a61b3e2bb98068c8ccb3bec7f159d05aa34102c12e"
+    },
+    {
+      "path": "scripts/qa/inspect-word-docx-structure.mjs",
+      "size": 5026,
+      "sha256": "8a5b2fa9e3d392b6b12e174f7a26b0d3321dbc2732749f1bf8dee2533267a32e"
+    },
+    {
+      "path": "scripts/qa/israel-all-images.mjs",
+      "size": 4938,
+      "sha256": "3fb681b3ab966110f0e7e3599d3f8effe1bad0885e6cf4ae5e9589512a23ea1d"
+    },
+    {
+      "path": "scripts/qa/israel-all-prepare.mjs",
+      "size": 18036,
+      "sha256": "d5dce2750597e6c43ad725fc975031b362462c37bbddb2439421f402f1d33b3d"
+    },
+    {
+      "path": "scripts/qa/israel-all-publish.mjs",
+      "size": 24823,
+      "sha256": "b87612ea8c3489d9cd3a08b7145ece50f07dc8b69c57c81bcd6b22eebc3a9d21"
+    },
+    {
+      "path": "scripts/qa/israel-all-render.mjs",
+      "size": 10145,
+      "sha256": "8080b54a3d5a6ff43156cb15e6f34af849895cb41db5108f8fc25520817a3443"
+    },
+    {
+      "path": "scripts/qa/israel-all-verify.mjs",
+      "size": 8690,
+      "sha256": "3456ba9492059dbdae44af83432d8e6f48f21c40f30a14f49f2163ccf95a1305"
+    },
+    {
+      "path": "scripts/qa/israel-mitzvot-transfer.mjs",
+      "size": 20943,
+      "sha256": "5f4d1192baf9315d6b35bcb44be93965860a3c28b0dbfd6d30b9373164c44beb"
+    },
+    {
+      "path": "scripts/qa/israel-teacher-guide-data.mjs",
+      "size": 13524,
+      "sha256": "beac36f27fd7b5f560d66869d900f5163ab6a33d01933b8026b0cb98092093c8"
+    },
+    {
+      "path": "scripts/qa/israel-teacher-guide.mjs",
+      "size": 32355,
+      "sha256": "311278f95401dfc63db39f4d2e44e13dc2f0f36b3d85fad834a41dc937e92bae"
+    },
+    {
+      "path": "scripts/qa/local-word-content-boundary-audit.mjs",
+      "size": 5741,
+      "sha256": "7563cf0660bfc7bf2da851fc51cc24155e323d49298fdb04669487e2ea8edde0"
+    },
+    {
+      "path": "scripts/qa/mishna-cross-unit-format-contract.mjs",
+      "size": 3450,
+      "sha256": "97c93e8daaaf7e78920b127e48fda3bd84436d4667b33f1e39877aac04363f75"
+    },
+    {
+      "path": "scripts/qa/mishna-cross-unit-format.mjs",
+      "size": 5027,
+      "sha256": "8f69a9d9573311b9c8c04076a9bb70cab4f004737b97bed5a78b0c9e8834c7b6"
+    },
+    {
+      "path": "scripts/qa/mishna-cross-unit-review.mjs",
+      "size": 22507,
+      "sha256": "7f9c61db3db1753770d51c47e3f48b8780d6f6698881fb74341bc6999c1168fe"
+    },
+    {
+      "path": "scripts/qa/mishna-cross-unit-visual.mjs",
+      "size": 7141,
+      "sha256": "3acdcaf8bd42146b1089b71c8b2b76e1d377a5d94a5411666721b8374cd13956"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-native-qa.mjs",
+      "size": 6280,
+      "sha256": "2036adaa1d91d55ecc218d924e6d07a166350abbf39ff9e0d0845b46f4da6cad"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-preservation.mjs",
+      "size": 3387,
+      "sha256": "b396127d224f7e59283360a270f720bbcfd2d2310c5983dfedade3bff80ede61"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-question-types.mjs",
+      "size": 9599,
+      "sha256": "94f0af2f459e4988e4e7ca9b44ad72518f62db246e6f282f32e8c917fc54a8f7"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-review-contract.mjs",
+      "size": 2109,
+      "sha256": "5c3095c1bad489486797ef303a0ef66bee3b0284ffd947e2a0115e6e75812dec"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-review.mjs",
+      "size": 15028,
+      "sha256": "6bae01aea0c2c9e19038aa7e706ee9c1f542a18ea043efef0e35a4f85a234da1"
+    },
+    {
+      "path": "scripts/qa/mishna-detailed-visual.mjs",
+      "size": 5959,
+      "sha256": "3c69f77ac6e0bd3e5ec10a2a0f134d0d6672ba394e3f16b58fd35ed1c202209e"
+    },
+    {
+      "path": "scripts/qa/mishna-manual-response-persistence.mjs",
+      "size": 3227,
+      "sha256": "c177aaef69345965653d34864aa2011adaec132b2099292ac39047e590fccee4"
+    },
+    {
+      "path": "scripts/qa/mishna-open-response-preview.mjs",
+      "size": 4346,
+      "sha256": "f30ffd2bbb9f440b91b349bc2ccd5153178ff9a9cbdbd15c3e87bc3b400316c4"
+    },
+    {
+      "path": "scripts/qa/mishna-open-response-settings.mjs",
+      "size": 18403,
+      "sha256": "914c42d9d584d0f303c272b4a8dc75b2c9faa80178e48cff3688a4cd7844a2d4"
+    },
+    {
+      "path": "scripts/qa/mishna-open-submit-contract.mjs",
+      "size": 2479,
+      "sha256": "afde60067e3190b6fef48a13b769d703481572da0a7e7e0a1703594cec76180c"
+    },
+    {
+      "path": "scripts/qa/mishna-open-submit-native.mjs",
+      "size": 7943,
+      "sha256": "ede4d82e46e92877beb73f9ff55ba459b10c2b7cc7615f35a0d4218afddd2909"
+    },
+    {
+      "path": "scripts/qa/mishna-open-submit-visual.mjs",
+      "size": 4135,
+      "sha256": "7ff0061e694baa26471c2e3780a3ececf5360d84a5fdf05e6f1863e8308e8e80"
+    },
+    {
+      "path": "scripts/qa/mishna-open-submit-worksheet.mjs",
+      "size": 3905,
+      "sha256": "d03eab93aa9f054da06b625222686a42bf3b62c3219d462f536ed65cf9525b37"
+    },
+    {
+      "path": "scripts/qa/mishna-open-submit.mjs",
+      "size": 19856,
+      "sha256": "0c10162f47b1b048593e902db1813155be810170ccc5dab0c8fb4cbb98f2dfcd"
+    },
+    {
+      "path": "scripts/qa/mishna-recording-editor-contract.mjs",
+      "size": 2318,
+      "sha256": "c6a964732362fd12d8d16e652d1643aba112645613178f7d3f021c92a0fdf845"
+    },
+    {
+      "path": "scripts/qa/mishna-recording-editor-native.mjs",
+      "size": 5640,
+      "sha256": "9f7d5eae0eb5aaebb3fc4218b2461e5fff84ce0b12a149d8a9b1aecfa6fcbf68"
+    },
+    {
+      "path": "scripts/qa/mishna-recording-editor-visual.mjs",
+      "size": 3074,
+      "sha256": "c3e4c8855b79b858bc91bb77f335d944e9c60ba9be7a1833ad1cf007c80ec386"
+    },
+    {
+      "path": "scripts/qa/mishna-recording-editor.mjs",
+      "size": 8259,
+      "sha256": "e9be48a0144f61f917f975a2d89a52b115d81c043c1b1f9b15283ee3d88959dd"
+    },
+    {
+      "path": "scripts/qa/mishna-response-table-probe.mjs",
+      "size": 2651,
+      "sha256": "7bbe4d6482d7d12def0839ef8570acf8d6516f12e66cbb342bdb13679f6c7672"
+    },
+    {
+      "path": "scripts/qa/mishna-response-template-word-count.mjs",
+      "size": 2350,
+      "sha256": "a1aa5e851bc69c902d697592c4c3b709f2b52a1da7e3275af39813a5ed70d1bf"
+    },
+    {
+      "path": "scripts/qa/mishna-scripture-review.mjs",
+      "size": 7949,
+      "sha256": "a780e9914c29ec156474422a38dd658814dde9db6bd7cd3c1287ebf580ce1f77"
+    },
+    {
+      "path": "scripts/qa/mishna-section-image-tiles.mjs",
+      "size": 4135,
+      "sha256": "56b11989763e60aafe19fecad11a7dec17370384e7cb34d5c5040e588b46b6d4"
+    },
+    {
+      "path": "scripts/qa/mishna-section-images-verify.mjs",
+      "size": 7877,
+      "sha256": "018ec6a68fe28066d90f1925b074a8fdf58f9feef50fe537c9e29c54050d0abf"
+    },
+    {
+      "path": "scripts/qa/mishna-section-images.mjs",
+      "size": 8262,
+      "sha256": "0644099864964c749b60b754d57514bd0ca65c53177c49c938ef1d7f85237cb7"
+    },
+    {
+      "path": "scripts/qa/mishna-unit-cross-review.mjs",
+      "size": 11179,
+      "sha256": "e3ffcb557dcf692d1f617318ec56b6988a3c263d7ba85b724a9228be2372d3fc"
+    },
+    {
+      "path": "scripts/qa/mishna-worksheet-instruction-images.mjs",
+      "size": 14562,
+      "sha256": "dc99ab68e57c5dd9a9d51607a020b4b0f439d4f80b452774974df9a38795fa4c"
+    },
+    {
+      "path": "scripts/qa/moodle-batch-publish-contract.mjs",
+      "size": 2105,
+      "sha256": "2074b58fb598af11fcbd144e27cce8649f30a8646dc85968d46f6127d47bd9de"
+    },
+    {
+      "path": "scripts/qa/moodle-edit-live-demo.mjs",
+      "size": 43795,
+      "sha256": "623ebbcf258a16e937ba693c8e787d5fd17fb9a5e0041525f7c903a059e60f1a"
+    },
+    {
+      "path": "scripts/qa/moodle-preview-layout.mjs",
+      "size": 3320,
+      "sha256": "382e1934f68a998f2811c65ca7f46a6624742572ead4a09b581ac8df8f56066e"
+    },
+    {
+      "path": "scripts/qa/moodle-publish-job-contract.mjs",
+      "size": 3312,
+      "sha256": "35416c833ccc4af4d8ce24b24c5396b863aa066f334b8db40b0cff18792576e2"
+    },
+    {
+      "path": "scripts/qa/moodle-section-order-contract.mjs",
+      "size": 2547,
+      "sha256": "5ab7dc7f1982afa088f6b21e744c60515c15b29af2b13507a79678f4a192f34c"
+    },
+    {
+      "path": "scripts/qa/moodle-teacher-guide-book-contract.mjs",
+      "size": 9751,
+      "sha256": "5c45854b8628bfa1325f982e469f19023f161604ebe119ec7343c866c77a9d63"
+    },
+    {
+      "path": "scripts/qa/normalize-berakhot-course-16845.mjs",
+      "size": 9838,
+      "sha256": "5d59832bb2f137685e8ab4e0d994dee72329eefd543d8f4b6ed9bdce18cbe04d"
+    },
+    {
+      "path": "scripts/qa/order-tefila-torah-sections.mjs",
+      "size": 3736,
+      "sha256": "c2ac17d7d1e95c3483d92e508ffdc4e318825b86c32ed502fc4ca07957a1310d"
+    },
+    {
+      "path": "scripts/qa/place-israel-summaries.mjs",
+      "size": 4175,
+      "sha256": "1ecd430cfc5d3375bae8320f4cd1d363c47959191d4050f0f47b1ca096f3e65e"
+    },
+    {
+      "path": "scripts/qa/prepare-berakhot-design-sample.mjs",
+      "size": 18088,
+      "sha256": "9955c456bed3d865cbb1ab2c8ba396dd2f2ef3cb940a9d6d78a248c193d8dc7e"
+    },
+    {
+      "path": "scripts/qa/prepare-gemara-bava-batra-pedagogical-fix.mjs",
+      "size": 3510,
+      "sha256": "040723fbde7833c44ba0e552bc8b67c803ff74c466acfd4cf5497af565521b3a"
+    },
+    {
+      "path": "scripts/qa/prepare-gemara-unit-4-lesson-11.mjs",
+      "size": 22118,
+      "sha256": "bf5d35d2278de07f4f7e2e74a417ae31b4ad1f07e93b1b42baa15ae3ef4d0f7b"
+    },
+    {
+      "path": "scripts/qa/prepare-halachah-unit.mjs",
+      "size": 5427,
+      "sha256": "098e3b1ffd99d478e006f2cd66204f7329f80b64f38dad2f7c99b30921595ec8"
+    },
+    {
+      "path": "scripts/qa/prepare-publish-gemara-teacher-guide-lesson-11.mjs",
+      "size": 19891,
+      "sha256": "2fb47e0f80c8ea9f8bfbfd63ebb6ab9f82296df7cd599819a826b408a5568152"
+    },
+    {
+      "path": "scripts/qa/prepare-tefila-torah-units.mjs",
+      "size": 9443,
+      "sha256": "66923921444844721111c72ae33377ee546efe3afe9e18e0b56971c1b79995f8"
+    },
+    {
+      "path": "scripts/qa/prepare-tzedaka-unit.mjs",
+      "size": 20931,
+      "sha256": "59495fbd373dec41f5b3db34a04da760fec532b4630e9e3c67964e9d3180c8d0"
+    },
+    {
+      "path": "scripts/qa/publish-berakhot-design-sample.mjs",
+      "size": 7422,
+      "sha256": "daa2488e8b7383d9216687d687caa111d00c785d62dea8d796342370372b0efb"
+    },
+    {
+      "path": "scripts/qa/publish-halachah-unit.mjs",
+      "size": 7484,
+      "sha256": "49cf515889e30beed1a69a80899897151403135a8bec5339dba7bf29898583fc"
+    },
+    {
+      "path": "scripts/qa/publish-israel-mitzvot.mjs",
+      "size": 7247,
+      "sha256": "e5771fb42fdd3b4ea394eac299fccd93e621bb61473831b912cf558136fcd1f1"
+    },
+    {
+      "path": "scripts/qa/publish-tefila-torah-units.mjs",
+      "size": 9357,
+      "sha256": "4871b2f79ce27d6e6c37700c741707d0f3289197c8ba69c25332f9f7c5084546"
+    },
+    {
+      "path": "scripts/qa/qa-local-word-docx-samples.mjs",
+      "size": 3559,
+      "sha256": "4a17962a4ae2f660b36562d897290a5828c1f95d7e2a8287f7f2385bc65cf5b5"
+    },
+    {
+      "path": "scripts/qa/reading-source-context-contract.mjs",
+      "size": 5750,
+      "sha256": "c470df6b8d295490d41f7cd711b54642524ff6211267db81688e2fa7a3622bb3"
+    },
+    {
+      "path": "scripts/qa/recover-halachah-first-import.mjs",
+      "size": 2660,
+      "sha256": "d9a9e5f34194d4a64c6f5525be9cfc5eb43cfea809a76f942772786d542072d1"
+    },
+    {
+      "path": "scripts/qa/refresh-moodle-storage-state.mjs",
+      "size": 6589,
+      "sha256": "7455a12d7afb3f3f274122d3821cb2a87531e33823bc0701f9a9429292b3bc09"
+    },
+    {
+      "path": "scripts/qa/refresh-moodle-template-presets.mjs",
+      "size": 3093,
+      "sha256": "17935a12962374fe7afee4f587deb3ab7b9354d769fca3662fae8e2e2aef2a51"
+    },
+    {
+      "path": "scripts/qa/register-halachah-profile.mjs",
+      "size": 1394,
+      "sha256": "33136138dc8e228d0a66f614d30116b0d3420445bd4206d2a705f391d0ea7725"
+    },
+    {
+      "path": "scripts/qa/rename-berakhot-lessons-4-5.mjs",
+      "size": 4658,
+      "sha256": "68a41168a0c907bf094d537aa8acb999ab44282f71624b1b83778ace4e07ec65"
+    },
+    {
+      "path": "scripts/qa/rename-berakhot-question-categories.mjs",
+      "size": 7257,
+      "sha256": "c44592d8a5e961a95194cc34252f634079603d37470d0e57b030be4eeb376fd5"
+    },
+    {
+      "path": "scripts/qa/render-pdf-windows.ps1",
+      "size": 2824,
+      "sha256": "de2d4286db786157e7bf5e9087a475daee183cda2ff8d79ffa5c535d985cbaf3"
+    },
+    {
+      "path": "scripts/qa/repair-tefila-torah-reading-context.mjs",
+      "size": 8805,
+      "sha256": "ed211af606992687578c3fa03cac75061c9722df11fc279ad42d6619bb1ec33e"
+    },
+    {
+      "path": "scripts/qa/replace-berakhot-vegetable-sorting.mjs",
+      "size": 8011,
+      "sha256": "4fcc0ac2a87bf213eab264c45bc27aa96190d30045779dd8d8a3445001fdbb20"
+    },
+    {
+      "path": "scripts/qa/replace-ezra-legacy-matching-bible-design.mjs",
+      "size": 14187,
+      "sha256": "b30264c5863ebe1c318f02c15207f8d5a88f3078e97c1419e2e755afbe4a77d5"
+    },
+    {
+      "path": "scripts/qa/replace-legacy-question-from-source-xml.mjs",
+      "size": 12061,
+      "sha256": "75c6ab50951b2f09a57ed628d6ed436de7d8678dd609eaa7edaeea02b749aa7f"
+    },
+    {
+      "path": "scripts/qa/restore-moodle-recyclebin-items.mjs",
+      "size": 18833,
+      "sha256": "1754b88fd106621caa7bc4f111985f79dc7f4998fc429bf010ffb147ddb8364a"
+    },
+    {
+      "path": "scripts/qa/summarize-reading-context-audit.mjs",
+      "size": 2710,
+      "sha256": "f9e98a7e578fec53c4f63ca5f0f63169464d5e3b5bba0dcc47f4f3bdfcf41e4a"
+    },
+    {
+      "path": "scripts/qa/tefila-torah-source-corrections.mjs",
+      "size": 8044,
+      "sha256": "b89b77ccf58065e444d79fd0c542a2324edb54b51932b11a82217ec842df5329"
+    },
+    {
+      "path": "scripts/qa/template-component-browser-qa.mjs",
+      "size": 16008,
+      "sha256": "8e16f846e369eb645bee5dc0ce1e6e470793e3611a032210dd90851d79d3fdce"
+    },
+    {
+      "path": "scripts/qa/template-component-catalog-contract.mjs",
+      "size": 7512,
+      "sha256": "bf8eedc3910f8245735a151127892fd2a8ba00a9211b187b7f2996084612afe9"
+    },
+    {
+      "path": "scripts/qa/torah-exams-headings.json",
+      "size": 243,
+      "sha256": "6e23da320d6cd910a65cefb248d4c2b50041a12178f830e6c2a81d144f45a492"
+    },
+    {
+      "path": "scripts/qa/torah-exams-headings.mjs",
+      "size": 14514,
+      "sha256": "63b2974bbd61e47bfff99478cdf4dc02a7ebe3e1a6a531684542a7dc045ad33e"
+    },
+    {
+      "path": "scripts/qa/torah-mitzvot-review.mjs",
+      "size": 44496,
+      "sha256": "9e5b21a256031b1b868445816cdf2e32e346d01446cb504e25fe3f97c13b2173"
+    },
+    {
+      "path": "scripts/qa/toshba-template-regression.mjs",
+      "size": 52529,
+      "sha256": "40782592b1bdb254b4161ecaf681b300b1b2afd6e5df920ef127451da3191ff0"
+    },
+    {
+      "path": "scripts/qa/transfer-berakhot-lesson-6.mjs",
+      "size": 24839,
+      "sha256": "df0299dd08a35d9579f110a0196bf70f3876d82700aba7c17356421a9c4ee547"
+    },
+    {
+      "path": "scripts/qa/transfer-prepared-unit.mjs",
+      "size": 6950,
+      "sha256": "31f0a039d13ba0eb4097bef2410bcbe9e3b5d304ff6fde48061d5de96383311c"
+    },
+    {
+      "path": "scripts/qa/transfer-word-drive-folder-to-existing-section.mjs",
+      "size": 42876,
+      "sha256": "eb2c00b8a81fbf493aa72c28d2ac4d1e1a8de24c49ce25363a497cca15b74ecf"
+    },
+    {
+      "path": "scripts/qa/transfer-word-drive-folder-to-moodle-topic.mjs",
+      "size": 27827,
+      "sha256": "504384e7e0e851c21e8e1be55a8fa614b51ddd7e0fa23d248c98f45c075a24a8"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-deck-contract.mjs",
+      "size": 2483,
+      "sha256": "3ea022550f9c428f13decd29029de1fd02ef6295a1c2a57c01eb8c2804b5d923"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-deck.mjs",
+      "size": 9652,
+      "sha256": "affe9e82348633eb9ce11029610ecb397fdabc8e333dc31dace97b49f7ef5dbc"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons12-contract.mjs",
+      "size": 9999,
+      "sha256": "8edb5993174dfbd6440ec6ac0da0b0087eb1e49c9f78af423d7ae63dd4e12f06"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons12.mjs",
+      "size": 12428,
+      "sha256": "c2f6e42c4543e86731f27bf59cca1b88c6be744eba817b45082f294db376268c"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons34-contract.mjs",
+      "size": 10249,
+      "sha256": "2ac58175c9ceb771c4d5c5d6952fa372c861296902ff518a14931c80e4b7f054"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons34.mjs",
+      "size": 6449,
+      "sha256": "0a9c82e3618e8cf62ca3e99b4cad74afa7c99d1213e80d37cee61adfd7bf89b6"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons56-contract.mjs",
+      "size": 12145,
+      "sha256": "07c211ce0bb70c74c20ea48efff2789fc2dded87d5c1e53efc5df0af3e0fe15a"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-lessons56.mjs",
+      "size": 14627,
+      "sha256": "446189c96a0a3a8d651813e11d9191608fc3eb0d9f8be1dcf7db916f3ad19748"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-native.mjs",
+      "size": 9943,
+      "sha256": "46b791b1c50bdebeecfa8e55e32d0eb2be07356c7162bfc77273730563538e1e"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-page-split.mjs",
+      "size": 7695,
+      "sha256": "7281f38727d4dd1c9d532fb10fbdd87ec0b0ced000c8eddbb27ff750969deb68"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-recording-ui.mjs",
+      "size": 4689,
+      "sha256": "1f73c6bebffc71d43a86accf6c9bc1da683a939e0b0c85298a856454840c1aa1"
+    },
+    {
+      "path": "scripts/qa/tzedaka-remaining-visual.mjs",
+      "size": 5543,
+      "sha256": "27edbc807cd8f01d4205ab2d90cae69ce3f0340cfc2b2e37b27cdce3b28bf14c"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-exam-check.mjs",
+      "size": 3000,
+      "sha256": "1ed5a3b2b3c7d7b0809802ea7bdf210c2e6e9dcf900d4bf634c31e101ae2b9df"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-exams.mjs",
+      "size": 17377,
+      "sha256": "d8da37537c49143f39ced21f308ddf439feea4d91a6ca807199312f166acd293"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-follow-up.mjs",
+      "size": 4781,
+      "sha256": "5768b2ebe6819e1ae64a78c68f88b67f5c1e22c220b604126a4ab3dbd9e90d67"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-repairs.mjs",
+      "size": 17337,
+      "sha256": "88c6ae0ed2d532c394cf6b8b5983a49c517e6a41f184e9fa14191f1644938936"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-review.mjs",
+      "size": 7496,
+      "sha256": "05a2a64bcd6fe4b87a45bd5649a9659776852858a34cc88160701703dd31cee5"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-sources.mjs",
+      "size": 1898,
+      "sha256": "8685718385d74a6740548abf7d3272dca0e6ae6f955f2d69d1a68030a6d69a97"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-verify.mjs",
+      "size": 7621,
+      "sha256": "49206f8a1259353a6b9f53eecf0fc93d49591d8a5c39f7d397c98e7a2d67237b"
+    },
+    {
+      "path": "scripts/qa/tzedaka-tefila-visual.mjs",
+      "size": 4378,
+      "sha256": "9786357cff2be041ad96380b8d62bf811f8c2fb85959bea48a2fda2629a08382"
+    },
+    {
+      "path": "scripts/qa/update-berakhot-design-october12.mjs",
+      "size": 17712,
+      "sha256": "dd214570a126a91ef0b3c048f3a5f4298086da98bf66f7e81a8ed7848a477c5e"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-answer-tables.mjs",
+      "size": 3679,
+      "sha256": "dd29c58870cc7186c52376a699ce41668591610e79e8296b41b6054449408327"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-cross-lesson-preview.mjs",
+      "size": 9767,
+      "sha256": "c2fc88409c8f034bd3c4c7b8e14b8f78892b40540c77df5b82087c944bec6d78"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-cross-lesson-september22.mjs",
+      "size": 4727,
+      "sha256": "26aa923fcf727ab4be372db7dca377a950657aa9279d6afb5303115cdac6f37e"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-design-sample.mjs",
+      "size": 6575,
+      "sha256": "eccb4e47bc433ca4265542619a5b48a860db8d18eeb6e81b61b819d296addaac"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-design-update-october12.mjs",
+      "size": 6619,
+      "sha256": "de0b4c05993bf926d8eacae8f82a0ef4947abe8f8770644b650a57bdf952c699"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-lesson-6-review.mjs",
+      "size": 7842,
+      "sha256": "2e65b5e2bf5a312b31d1d9f64e45463b686c1e95906303c00b74c7c9731db47f"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-lesson2-september17.mjs",
+      "size": 7555,
+      "sha256": "6f5130cd57eb81ab3847b21e13d390c64112f658ddb1b89315c836ac9a944e1b"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-remaining.mjs",
+      "size": 6519,
+      "sha256": "7a0cce9e652358cbf7ce77a9c851598a3e5e30e17282c64329e577e4adf724e1"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-slides-preservation.mjs",
+      "size": 4894,
+      "sha256": "733452e201aaecac709d79f5148ca7cc0779df0f439d6eae047c4ef6effbe20f"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-slides-visual.mjs",
+      "size": 5513,
+      "sha256": "fbb57242ef9c4a1c887974d49d17fa3b2149aef853f591d62658d597b3a482b9"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-two-question-tries.mjs",
+      "size": 6605,
+      "sha256": "e2c69ea09e83b8be025ed374d1a4d494c512b1292d6703cc55f73e78f76cb2f3"
+    },
+    {
+      "path": "scripts/qa/verify-berakhot-vegetable-sorting.mjs",
+      "size": 4128,
+      "sha256": "6622723d76b6e09428924d2f338f08df8be7057266ad5d1eb98a77538a17655b"
+    },
+    {
+      "path": "scripts/qa/verify-ezra-bible-profile-live.mjs",
+      "size": 12847,
+      "sha256": "56b4831eac28fc40956980111b7276da927ddf8dde54c8fed538198b1ac499f2"
+    },
+    {
+      "path": "scripts/qa/verify-halachah-approved-keys.mjs",
+      "size": 3082,
+      "sha256": "43a0882322636aea07fc1d0b7c9f515a164100604ed501e144a379a60bdcf120"
+    },
+    {
+      "path": "scripts/qa/verify-halachah-unit.mjs",
+      "size": 3877,
+      "sha256": "afe29005881525078191168fb157ae6f6bad97d51b0e46cf842f802bfc0c8318"
+    },
+    {
+      "path": "scripts/qa/verify-israel-interactions.mjs",
+      "size": 4792,
+      "sha256": "9d02371b5f513e285ce2a93e1d82ab3419d752183084646a03423858ab2f6023"
+    },
+    {
+      "path": "scripts/qa/verify-israel-mitzvot.mjs",
+      "size": 9900,
+      "sha256": "ac1f776fe743df2f596a68f2d44c964faaf46a5b80f48b3070ce5c0d0f718e17"
+    },
+    {
+      "path": "scripts/qa/verify-live-gemara-teacher-guide-redesign.mjs",
+      "size": 3587,
+      "sha256": "893b070b33d95516d8cb573a0b884d2b5f7f48f3106aacc7504db011a95eec6a"
+    },
+    {
+      "path": "scripts/qa/verify-production-diagnostics.mjs",
+      "size": 3392,
+      "sha256": "dfb220dfbf032a55441c0949cdeaec50ec42ee80d52ba73918c8351184135043"
+    },
+    {
+      "path": "scripts/qa/verify-transferred-unit.mjs",
+      "size": 9645,
+      "sha256": "30e52780e0f9c90f0947f753df0f07b87d43de16afd8ce6eb0a92e9a3d8f798a"
+    },
+    {
+      "path": "scripts/qa/verify-unit-activities.mjs",
+      "size": 3157,
+      "sha256": "cb37c190f2d7f61fe48bbef8acf13f7a8029612f69ea4c979c3b1886f5eaf058"
+    },
+    {
+      "path": "scripts/qa/verify-unused-berakhot-deletion-october12.mjs",
+      "size": 4739,
+      "sha256": "b5b6ce483cc90258f45228e7cbf3f7b732b53a7379d350cec044d04c6055f34c"
+    },
+    {
+      "path": "scripts/qa/word-flow-browser-qa.mjs",
+      "size": 41992,
+      "sha256": "4b691a1736d018ddfbe4e8193fdcb92bbc41cdaa9c3b730906605b21cf35d686"
+    },
+    {
+      "path": "scripts/qa/word-flow-content-coverage.mjs",
+      "size": 12832,
+      "sha256": "52b75b7928c6c534cfff2def344923faf91f55e0f68eaa912f66bb021f341780"
+    },
+    {
+      "path": "scripts/qa/word-flow-draft-approval-contract.mjs",
+      "size": 1486,
+      "sha256": "f99cc0fe1535bb0b0ad6802f4eab557f855d0089fd0e192a46e20f430291fa82"
+    },
+    {
+      "path": "scripts/qa/word-flow-synthetic-killer-qa.mjs",
+      "size": 153167,
+      "sha256": "14307871b494330d0b341644a4a0929025d0880ef3c2088722ab884514e1b77e"
+    },
+    {
+      "path": "scripts/qa/worksheet-template-settings-qa.mjs",
+      "size": 17046,
+      "sha256": "2e38084a1ab21a5914afb260e7451f840b4c00fe2239ccfbd00fe3ff5351e1b9"
+    },
+    {
+      "path": "src/app.module.ts",
+      "size": 551,
+      "sha256": "76200a15da2763e13cc3430e4b0070f8744f3ce4b6c8e583ce494a9014d188e4"
+    },
+    {
+      "path": "src/class-e-shared/ddmarkerTypes.ts",
+      "size": 349,
+      "sha256": "aa663d98a34dfedd5267e1833a40bbe8a3c1e85671df1fe468ca89cced07a672"
+    },
+    {
+      "path": "src/class-e-shared/ddwtosTypes.ts",
+      "size": 145,
+      "sha256": "38613184b84cd79ecadd873d72c2f04af016c6051d5557ffef47d8bfdbd0e162"
+    },
+    {
+      "path": "src/class-e-shared/designTypes.ts",
+      "size": 778,
+      "sha256": "cc5dd6810d8c359eeb84f9a6eb65241d55ca9f688a26cfa658e1d2bd806503d9"
+    },
+    {
+      "path": "src/class-e-shared/htmlUtils.ts",
+      "size": 2138,
+      "sha256": "e02f7b548d4a8e11492b2ff4e55eed0d499d90e2f6724f6c446d4c512cd96bea"
+    },
+    {
+      "path": "src/class-e-shared/questionDataTypes.ts",
+      "size": 181,
+      "sha256": "ba8260e476bfcaa4c659bba57b5b0e396daadee532a2e2807db6afd18c0cca74"
+    },
+    {
+      "path": "src/class-e-shared/wordselectTypes.ts",
+      "size": 217,
+      "sha256": "b8aeb1236fcae8481012497db5d5d49a2cba11664af49ddf4e6fb368b13e61b2"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/americanQuestion.ts",
+      "size": 3804,
+      "sha256": "91bba29ea1fd1a244a1f9f7a001f44ef55c0f33bd929843eb90ede9e83377aa4"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/cloudTagToEssay.ts",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/ddmarker.ts",
+      "size": 5252,
+      "sha256": "4d84466f88a9deecc5cec7c49e48c5584e348b5441f0f9b0f09f3f3a796cfb7f"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/description.ts",
+      "size": 1891,
+      "sha256": "6b5b058ccf02a2840f31aceca1905340c32cb981c7716e029773683c681e0c47"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/designComponents.full.json",
+      "size": 4365,
+      "sha256": "8584af2bd1c085f6f1cd5993d66dcc50d20cf1db05dd9e8b05b2b411aebb7608"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/design_template_matcher.ts",
+      "size": 5222,
+      "sha256": "d8fb20aab41bee2f2ea851f12918301b4b21627e5002b5fe4c1d09b702b3d70c"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/essay.ts",
+      "size": 8863,
+      "sha256": "b36d9bc46ca395fca79fcd620c081a49e666840354ee922e062fb6290112b0a9"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/gapfill.ts",
+      "size": 8755,
+      "sha256": "ec5fbdc81f74f33638e41bc604bdfdff133cea41c058f6c13b1da3c591ebd829"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/groupMatch.ts",
+      "size": 16355,
+      "sha256": "f1a560439de87cc5d51b188ab86dfa0f498c297f7653ec3f4c503d3a8aae80e4"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/llmHtmlDesignPipeline.ts",
+      "size": 6744,
+      "sha256": "93ce63cb1a2695d48f283d4c2f40c7551f9015451f96967b3f85a9cecbfcc508"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/matching.ts",
+      "size": 9124,
+      "sha256": "63c5fa2f43a7ab6e5205e6003b8a3ed56bd2e4729e3b05e1fe1a0100b1a68090"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/moemarker.ts",
+      "size": 1952,
+      "sha256": "5172e5c08b3bbed5fcc287c0a36bbf3a6f18c6d2844b65d0a4d9e15f724d0fda"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/quiz.ts",
+      "size": 5888,
+      "sha256": "9d4d1242f63a4eda39e37bd291569f81463d3b901439127ebbab7cf5a931d12b"
+    },
+    {
+      "path": "src/class-e-to-xmlModule/wordselect.ts",
+      "size": 26391,
+      "sha256": "7dad661878953c15622b218af2ad92be083ea5d55dff0e8e591eb57b01d24f22"
+    },
+    {
+      "path": "src/diagnostics/diagnostics.controller.ts",
+      "size": 2273,
+      "sha256": "2916a827aa2ea0a3ad1d28403a763ebbb222909e8365f2f88879b3491652d7e0"
+    },
+    {
+      "path": "src/diagnostics/diagnostics.filter.ts",
+      "size": 1546,
+      "sha256": "2ef59326b91fa55a8c565a63fdd3b4d4640d1b7423a7a083c7f14d1199181a53"
+    },
+    {
+      "path": "src/diagnostics/diagnostics.module.ts",
+      "size": 334,
+      "sha256": "da47473b64bc1e490f2b8aea817d333a61c9a51c64a00d5135db2db7f9ed56fb"
+    },
+    {
+      "path": "src/diagnostics/diagnostics.service.ts",
+      "size": 10269,
+      "sha256": "6ee2e5a070ecbaea36c844aa3a45e6e300970373e88265da2b5cd3ab56063af0"
+    },
+    {
+      "path": "src/google-drive-source/google-drive-source.controller.ts",
+      "size": 2970,
+      "sha256": "b30ea940f4f9713020b751c76013d7ee616acf604f600a8381c3521c42b65bed"
+    },
+    {
+      "path": "src/google-drive-source/google-drive-source.module.ts",
+      "size": 385,
+      "sha256": "1e048a2cc9612ecec5d6782b1518aed43d9b0d626262c027a505bf64a0caec3f"
+    },
+    {
+      "path": "src/google-drive-source/google-drive-source.service.ts",
+      "size": 22687,
+      "sha256": "cdcd020b241813d2343c00cd1015dbf3855567d7e7c64040013f60435e34f298"
+    },
+    {
+      "path": "src/health.controller.ts",
+      "size": 257,
+      "sha256": "531c3002a0b9b8df112b6953b2447f8ee10a3a6f4b335b83e33b607ce753f652"
+    },
+    {
+      "path": "src/main.ts",
+      "size": 3321,
+      "sha256": "15c613825cb368e684c887664ac9c5834b1a1ac2aca74a0158f6b347bc0f65dd"
+    },
+    {
+      "path": "src/render/google-fonts.service.ts",
+      "size": 4976,
+      "sha256": "e93daf1b2ccb5cbf261e828121e121febea5b993097482b67ec2cf6d21094dab"
+    },
+    {
+      "path": "src/render/moodle-choice-selection.ts",
+      "size": 594,
+      "sha256": "cfcad5d7d4f03c36186491f9dcc3256afb2a0302f5ecdb66b6f437ba5af0e8f3"
+    },
+    {
+      "path": "src/render/moodle-question-sync.service.ts",
+      "size": 313049,
+      "sha256": "3a836fec04c68ad9a104e9ca31b06aef40f98cfc4d3becafed6d7f24b1f0695d"
+    },
+    {
+      "path": "src/render/moodle-section-order.ts",
+      "size": 1590,
+      "sha256": "1e621e622b9f6fd0376c4a2c650f75581c6654a45ac5d2a70ac8221a0f8c014a"
+    },
+    {
+      "path": "src/render/moodle-teacher-guide-book.ts",
+      "size": 26935,
+      "sha256": "38350fb428c8efb509edd7fe5b1f31e6f14fbe042a8d13b79e745b2ea4864fd8"
+    },
+    {
+      "path": "src/render/moodle-template-dynamics.ts",
+      "size": 9845,
+      "sha256": "370ed353152d1bc1a80769d4c1ba79b4b7de3a3f795bbe2f311906c4b6a0e415"
+    },
+    {
+      "path": "src/render/moodle-template-presets.json",
+      "size": 167957,
+      "sha256": "92b799c5fd7be0f2555cc653466edf31bd157c6d437c3d6b0c5a9b49720e08c3"
+    },
+    {
+      "path": "src/render/moodle-template-presets.ts",
+      "size": 1911,
+      "sha256": "5aed57457df2eb19a4703ca4e264b7d9d6a095843590970e5bb47e870b2d3a00"
+    },
+    {
+      "path": "src/render/moodle-worksheet-publish-job.service.ts",
+      "size": 7041,
+      "sha256": "5d4cdd70c5eb74be65ec9e6ab35ce31c147c0d260238a9437649f9d8273c7fc0"
+    },
+    {
+      "path": "src/render/parsed-lesson-render.service.ts",
+      "size": 4176,
+      "sha256": "dcfe8f5ee9d4897e563dbc54ade306697d62c66f0657927003e86a1ccc97e65a"
+    },
+    {
+      "path": "src/render/render.controller.ts",
+      "size": 41338,
+      "sha256": "158ed20bc848c6d4c15a37fc31fbfa8528eb8f95857bba11a36531ad9efb722a"
+    },
+    {
+      "path": "src/render/render.module.ts",
+      "size": 911,
+      "sha256": "3306aca6fd5c7e9ddef9cc6922f85a3a9a0ad1f1ef88df7c344255bdd3a40b6b"
+    },
+    {
+      "path": "src/render/split-screen-xml.ts",
+      "size": 1451,
+      "sha256": "165d958517828b80cc7901c1c36b613ede20af9ac1a98b238aee0e29dce38813"
+    },
+    {
+      "path": "src/render/template-mbz.service.ts",
+      "size": 57710,
+      "sha256": "10a68fb5fc08b4c9ada002e30abb13e1f963531d03dd8a11945df93e828d1f6d"
+    },
+    {
+      "path": "src/render/template-settings.service.ts",
+      "size": 36328,
+      "sha256": "6cf6fb4913164511cf27d4b365450e4239fcd2b43d8a88e07e054679e1601461"
+    },
+    {
+      "path": "src/render/toshba-teacher-guide.ts",
+      "size": 15846,
+      "sha256": "0dc68a77caf934705b12b92174418d15934c8067c01425f31bed39303b489c90"
+    },
+    {
+      "path": "src/render/word-flow-draft.service.ts",
+      "size": 10110,
+      "sha256": "51dc62c50dfe5f0c900b9b0ff1a1fafd2c0f9c5c8c67f0d445f0e4062f6c5a9c"
+    },
+    {
+      "path": "src/server.ts",
+      "size": 18,
+      "sha256": "d8c6db826f50f10bad6eb6edace1843628fb5ecf5d1dccebd0b6f77d02858414"
+    },
+    {
+      "path": "src/word-flow/wordFlowEngine.ts",
+      "size": 22017,
+      "sha256": "a098768a64169530e13a82daa9c2d73203c2e15888ea5fd3a443cbcb7eb4fea9"
+    },
+    {
+      "path": "src/word-lesson/annotateLessonDocx.ts",
+      "size": 21274,
+      "sha256": "fd99224dfb02d62e119da58a50210d69598b0ab0700638827c6716959606976e"
+    },
+    {
+      "path": "src/word-lesson/companionSource.ts",
+      "size": 32790,
+      "sha256": "016740a64d405749447762fa9049e96a229663e1eed79d0cf3acf270a640c963"
+    },
+    {
+      "path": "src/word-lesson/comparisonDocx.ts",
+      "size": 20913,
+      "sha256": "66f19172b43ef06f0c64fd7c20cca1e2d5c879a3277415ccccc09864810d7685"
+    },
+    {
+      "path": "src/word-lesson/contentPresentation.ts",
+      "size": 27207,
+      "sha256": "d9afd4665581599a0e5877dfafe2cc0a81edeceee4afe27905a1223e6c93445b"
+    },
+    {
+      "path": "src/word-lesson/halachaReading.ts",
+      "size": 10812,
+      "sha256": "6a13786a28d84ead47efdf58cb03f7d0d4378e08929828d5aa30701ea99f7e89"
+    },
+    {
+      "path": "src/word-lesson/helpers.ts",
+      "size": 7963,
+      "sha256": "0bdb361413c81af6ab3103aac24584d5919e9a45f5790e6e5ecfe67bfdee730b"
+    },
+    {
+      "path": "src/word-lesson/integrity.ts",
+      "size": 20247,
+      "sha256": "1bd47afab00cc026cd0486d3a1fd3a6d244d02f649b1d06b25cee27e7894c3e9"
+    },
+    {
+      "path": "src/word-lesson/lessonModuleArtifacts.ts",
+      "size": 187321,
+      "sha256": "f026272a336e2f5acce7b30a64be5d00b2b504955b9bd7eb1a3a472d8a8f6ae8"
+    },
+    {
+      "path": "src/word-lesson/newTemplateDocx.ts",
+      "size": 33944,
+      "sha256": "1ebb08139ac22bb127fdfd34377d8ec36415a2ac68fa8eb380949f034581f644"
+    },
+    {
+      "path": "src/word-lesson/parse/googleDriveFolder.ts",
+      "size": 20302,
+      "sha256": "e18e5dc09762d7d8095a9803251489e2d3cac461f8260ab9d5d9e83d7aef0233"
+    },
+    {
+      "path": "src/word-lesson/parseLessonDocx.ts",
+      "size": 338451,
+      "sha256": "ed6adea878e859335053919adb76bb4d630a32576e493189271afac18630fc60"
+    },
+    {
+      "path": "src/word-lesson/readingSourceContext.ts",
+      "size": 4070,
+      "sha256": "d41c8f58d995d52e1c1b41dea5ec6def5fc3771e831031528ab939e462c5455e"
+    },
+    {
+      "path": "src/word-lesson/template-settings/componentCatalog.ts",
+      "size": 9913,
+      "sha256": "a9bb3b459521a1ed4ae76d083fdd484bac5342c51a296b306b6be0eac4ac8804"
+    },
+    {
+      "path": "src/word-lesson/template-settings/defaults.ts",
+      "size": 57384,
+      "sha256": "5ac66f101cd7e94636c265179a595d9fd8548c6d47df963357153f074798b236"
+    },
+    {
+      "path": "src/word-lesson/template-settings/halacha-source.json",
+      "size": 19132,
+      "sha256": "c0fe04c69f0cd3eed6a677d9bdd69b8becd701ce7ad07367e6672036588cc43f"
+    },
+    {
+      "path": "src/word-lesson/template-settings/halacha.ts",
+      "size": 7621,
+      "sha256": "6df9aa6f9554238b967bc929703bd7631edfb44877effbb99d16ddc83678118f"
+    },
+    {
+      "path": "src/word-lesson/template-settings/mishnatRafaelLogo.ts",
+      "size": 23196,
+      "sha256": "3dcf3053ff0e2414eecd497396b304ec9dc7e7c58002f20a0925e03a13482b1a"
+    },
+    {
+      "path": "src/word-lesson/template-settings/renderer.ts",
+      "size": 2434,
+      "sha256": "b802a707ce68bbf889c133c757d7ec26923f402456636517024a7a3d582443a4"
+    },
+    {
+      "path": "src/word-lesson/template-settings/tableStyles.ts",
+      "size": 956,
+      "sha256": "975cac41f18bc04446a41135ae4d6b911d6e4d2b181b399db29cbaa9631c0864"
+    },
+    {
+      "path": "src/word-lesson/template-settings/toshbaTheme.ts",
+      "size": 4602,
+      "sha256": "69b5451d5fe1709fe6d453e7dbea0eced0e9caa7ccf62f2790329a4be39aad98"
+    },
+    {
+      "path": "src/word-lesson/template-settings/types.ts",
+      "size": 5627,
+      "sha256": "bb4ab0079d3b72e46ebe463e4d12a93445e79cb9bb282efc1108234d926f497b"
+    },
+    {
+      "path": "src/word-lesson/template-settings/validator.ts",
+      "size": 12268,
+      "sha256": "fd6420c3a8d678dedfdf8842530d7037327e0163cbd1c9e2d95684610399ba03"
+    },
+    {
+      "path": "src/word-lesson/types.ts",
+      "size": 4511,
+      "sha256": "e58533dffe60a755b7636dad7faf6b28083e77e16aa295f696c6edf35a57d262"
+    },
+    {
+      "path": "src/word-lesson/word-lesson.controller.ts",
+      "size": 7809,
+      "sha256": "3a3565a0763eaecc02c0be1c71e8b31e9682519bfdafffc5dbf2e28c703ffd81"
+    },
+    {
+      "path": "src/word-lesson/word-lesson.module.ts",
+      "size": 199,
+      "sha256": "071600cefb59c9783e02858df51dff2215e9f274c238fc2b143cf8e2c10a89f7"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 425,
+      "sha256": "625d247a0333ecdcade8c1b2cea29e9a1f7b5115217fa79da27e85f1bfb00435"
+    },
+    {
+      "path": "README.md",
+      "size": 1083,
+      "sha256": "b4a7a8ef0c94f8941d261816e4c817b6352c4deb787c0e0bc0c5e43e74b0d0b4"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 920,
+      "sha256": "cdef447d0e4746e89098a5e9bbf62de314f61e274f79fbff9a0ccb8df8cca61b"
+    },
+    {
+      "path": "SOURCE_SNAPSHOT.json",
+      "size": 97633,
+      "sha256": "96b60175595a783225aa0d56c3894ce626e1eed70c874015e2a06fa52dca9826"
+    }
+  ]
+}

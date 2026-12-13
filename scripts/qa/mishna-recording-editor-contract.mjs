@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+import {recordingText,isRecording,settings} from './mishna-recording-editor.mjs';
+import {serializeFieldChanges} from './mishna-detailed-review.mjs';
+for(const text of ['הקליטו את עצמכם קוראים את המשנה','קראו את המשנה והקליטו עצמכם','צלמו את עצמכם מסבירים','נא להקליט את ההסבר'])assert.ok(recordingText(text));
+for(const text of ['הסבירו מה קרה בסרטון שראיתם','הכינו כרזה מעוצבת','צרפו את קובץ הכרזה','הקשיבו להקלטה וענו על השאלה','הסבירו מדוע אסור להקליט אדם בלי רשות','מה הבעיה בהקלטת וידאו באירוע פרטי?'])assert.equal(recordingText(text),false);
+const q={type:'qtype_essayautograde',fields:Object.entries({'questiontext[text]':'<p>הקליטו את עצמכם</p>',responseformat:'editorfilepicker',responserequired:'0',attachments:'1',attachmentsrequired:'1',minwordenabled:false,minwordlimit:'0',maxwordenabled:false,maxwordlimit:'0',enableautograde:'1',itemtype:'5',itemcount:'1',responsefieldlines:'5'}).map(([name,v])=>typeof v==='boolean'?{name,checked:v,value:'1'}:{name,value:v})};
+assert.ok(isRecording(q));assert.equal(isRecording({...q,type:'qtype_description'}),false);const next=settings(q);assert.equal(next.responseformat,'editorfilepicker');assert.equal(next.attachments,'0');assert.equal(next.attachmentsrequired,'0');assert.equal(next.enableautograde,'0');assert.equal(next.minwordenabled,false);assert.ok(!('questiontext[text]'in next));assert.ok(!('responsefieldlines'in next));
+const dom=new JSDOM('<form><input type="checkbox" name="minwordenabled" checked value="1"><input name="unchanged" value="keep"></form>'),body=serializeFieldChanges(dom.window.document.querySelector('form'),{minwordenabled:false});assert.equal(body.has('minwordenabled'),false);assert.equal(body.get('unchanged'),'keep');dom.window.close();
+console.log(JSON.stringify({recordingDirectivesDetected:true,watchingVideoIsNotRecording:true,otherFileTasksExcluded:true,richMediaEditor:true,noSeparateFileUpload:true,noWordOrFileAutograding:true,originalContentAndHeightPreserved:true,uncheckedCheckboxIsAbsent:true,networkRequests:0}));

@@ -1,0 +1,9 @@
+node_modules
+output
+temp
+.git
+.github
+.vscode
+*.log
+.env
+.env.*

@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {buildVerseIndex,vocalizeHtml,consonants} from './mishna-scripture-review.mjs';
+import {binary,oneAttempt} from './mishna-detailed-review.mjs';
+const index=buildVerseIndex([{book:'Leviticus',he:[['וְכִי יָמוּךְ אָחִיךָ וּמָטָה יָדוֹ עִמָּךְ וְהֶחֱזַקְתָּ בּוֹ']]},{book:'Exodus',he:[['מִדְּבַר שֶׁקֶר תִּרְחָק וְנָקִי וְצַדִּיק אַל תַּהֲרֹג']]},{book:'Genesis',he:[['אֶת כָּל הַכֶּסֶף']]}]);
+const html='<p>כתוב (ויקרא כה): וכי ימוך אחיך ומטה ידו עמך והחזקת בו</p>',result=vocalizeHtml(html,index);assert.ok(result.edits.length);assert.ok(result.html.includes('וְהֶחֱזַקְתָּ'));assert.equal(consonants(result.html),consonants(html));assert.equal(vocalizeHtml(result.html,index).html,result.html);
+assert.equal(vocalizeHtml('<p>איך השקעתם את כל הכסף? (בראשית)</p>',index).edits.length,0);
+const fill=vocalizeHtml('<p>כתוב (שמות כג): מדבר שקר [תרחק] ונקי וצדיק אל תהרג</p>',index,{gapfill:true});assert.ok(fill.html.includes('[תרחק]'));assert.ok(!fill.html.includes('[תִּרְחָק]'));
+const labels=a=>a.map((value,i)=>({name:`answer[${i}][text]`,value}));
+assert.ok(binary({type:'qtype_multichoice',fields:[{name:'single',value:'1'},...labels(['נכון','לא נכון'])]}));assert.equal(binary({type:'qtype_multichoice',fields:[{name:'single',value:'1'},...labels(['א','ב','ג'])]}),false);
+assert.ok(binary({type:'qtype_match',fields:[{name:'subanswers[0]',value:'מתקיים'},{name:'subanswers[1]',value:'לא מתקיים'}]}));
+assert.deepEqual(oneAttempt([{name:'penalty',value:'0'},{name:'hint[0][text]',value:'נסו שוב'},{name:'hintclearwrong[0]',checked:true}]),{penalty:'1','hint[0][text]':'','hintclearwrong[0]':false});
+console.log(JSON.stringify({vocalizationPreservesLetters:true,conservativeShortPhrases:true,gapAnswerUnchanged:true,binaryClassification:true,oneAttempt:true,networkRequests:0}));

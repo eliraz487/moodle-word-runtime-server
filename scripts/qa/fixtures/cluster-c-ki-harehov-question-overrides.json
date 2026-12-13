@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sourceFolderUrl": "https://drive.google.com/drive/folders/13sLHECx_13lJocNZTXMZNqRZDzpRUHn8",
+  "overrides": [
+    {
+      "lessonIndex": 3,
+      "pageNumber": 1,
+      "questionNumber": 2,
+      "expectedQuestionText": "משפט הפתיחה של השיר \"כי הרחוב הוא סף ביתו של האלוהים\" מכיל ניגוד בולט. מהו הניגוד?",
+      "correctOptionIndexes": [
+        0
+      ],
+      "reason": "במסמך המקור מופיעה הערת כותב שחסרה תשובה נכונה מסומנת; האפשרות הראשונה היא הניגוד המתואר בשאלה."
+    }
+  ]
+}

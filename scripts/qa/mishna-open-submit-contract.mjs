@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+import {settingsFor,submissionBody} from './mishna-open-submit.mjs';
+const question=values=>({fields:Object.entries(values).map(([name,value])=>({name,value}))});
+const plain=question({'questiontext[text]':'<p>הסבירו את עמדתכם.</p>',responseformat:'plain',attachments:'0',attachmentsrequired:'0'});
+const written=settingsFor(plain);assert.equal(written.mode,'words');assert.equal(written.values.enableautograde,'1');assert.equal(written.values.minwordlimit,'5');assert.equal(written.values['correctfeedback[text]'],'<p>הוגש</p>');
+const table=settingsFor(question({'responsetemplate[text]':'<table><tr><th>שם המשנה</th><th>תשובה ונימוק</th></tr><tr><td>דוגמה</td><td></td></tr></table>',responseformat:'editor'}));assert.equal(table.values.minwordlimit,'10');assert.equal(table.values.allowsimilarity,'100');assert.ok(!('responsetemplate[text]'in table.values));
+const recording=settingsFor(question({'questiontext[text]':'<p>הקליטו את עצמכם וצרפו את הקובץ.</p>',responseformat:'editorfilepicker',attachments:'0',attachmentsrequired:'0'}));assert.equal(recording.mode,'files');assert.equal(recording.values.itemtype,'5');assert.equal(recording.values.itemcount,'1');assert.equal(recording.values.minwordenabled,false);assert.equal(recording.values.attachments,'1');assert.equal(recording.values.responserequired,'0');
+const files=settingsFor(question({responseformat:'noinline',attachments:'-1',attachmentsrequired:'2'}));assert.equal(files.mode,'files');assert.equal(files.values.attachments,'-1');assert.equal(files.values.attachmentsrequired,'2');
+assert.ok(!('questiontext[text]'in recording.values));assert.ok(!('responsefieldlines'in written.values));
+const dom=new JSDOM('<form><input type="checkbox" name="maxwordenabled" value="1" checked><input type="checkbox" name="minwordenabled" value="1"><input name="unchanged" value="retained"></form>'),body=submissionBody(dom.window.document.querySelector('form'),{maxwordenabled:false,minwordenabled:true});assert.equal(body.has('maxwordenabled'),false);assert.equal(body.get('minwordenabled'),'1');assert.equal(body.get('unchanged'),'retained');dom.window.close();
+console.log(JSON.stringify({plainFiveWords:true,tableTextExcluded:true,originalTextAndHeightPreserved:true,recordingNeedsFileNotWords:true,existingUploadCapacityPreserved:true,falseCheckboxOmitted:true,networkRequests:0}));

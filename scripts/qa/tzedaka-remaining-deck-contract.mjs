@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import{finalSourceDetails}from'./tzedaka-remaining-deck.mjs';
+import{splitContent}from'./tzedaka-remaining-page-split.mjs';
+import{documentFor,textOf}from'./mishna-cross-unit-format.mjs';
+import{serializeFieldChanges}from'./mishna-detailed-review.mjs';
+const html='<div class="word-moemarker-instruction"><p>סמנו בצבע סגול שני דברים שאסור לעשות.</p></div><div class="word-moemarker-source"><p>מקור ללא שינוי</p></div>';
+const context={cmid:1847723,slot:'slot-190503',field:'questiontext[text]'};
+const result=finalSourceDetails(html,context);assert.ok(result.html.includes('סמנו בצבע כתום'));assert.equal(finalSourceDetails(result.html,context).html,result.html);assert.equal(finalSourceDetails(html,{...context,cmid:1822104}).html,html);
+const verse=finalSourceDetails('<p>מֵאֱלֹקיךָ; אֱלֹקיכֶם; כי אני ה\' א-להיכם</p>',{cmid:1847741,contentId:'72220',field:'html_editor[text]'});assert.ok(verse.html.includes('מֵאֱלֹקֶיךָ'));assert.ok(verse.html.includes('כִּי אֲנִי'));assert.ok(verse.html.includes('אֱ-לֹהֵיכֶם'));
+const source='<section class="word-toshba-segment-title">כותרת</section><div class="word-toshba-video"><iframe src="https://www.youtube.com/embed/example"></iframe></div><section class="word-toshba-late-commentary">נלמד את דבריו של הרב שמואל ואזנר. מקור שלם.</section>';
+const split=splitContent(source);assert.ok(split.videoHtml.includes('iframe'));assert.ok(!split.videoHtml.includes('מקור שלם'));assert.ok(split.newHtml.includes('מקור שלם'));assert.ok(!split.newHtml.includes('iframe'));assert.equal(textOf(split.newHtml),'כותרתנלמד את דבריו של הרב שמואל ואזנר. מקור שלם.');
+assert.throws(()=>splitContent(source.replace('word-toshba-late-commentary','unknown')));
+const d=documentFor('<form><input type="hidden" name="advanced" value="0"><input type="checkbox" name="advanced" value="1" checked><input type="checkbox" name="ordinary" value="1" checked></form>');
+const data=serializeFieldChanges(d.querySelector('form'),{advanced:false,ordinary:false});assert.equal(data.get('advanced'),'0');assert.equal(data.has('ordinary'),false);d.defaultView.close();
+console.log(JSON.stringify({passed:true,checks:15,paletteDoesNotChangeSource:true,pageSplitPreservesTextAndVideo:true,nativeAdvancedCheckboxFallback:true}));

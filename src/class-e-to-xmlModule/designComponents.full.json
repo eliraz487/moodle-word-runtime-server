@@ -1,0 +1,154 @@
+{
+  "version": "1.0.0",
+  "direction": "rtl",
+  "fontDefault": "Assistant, Arial, sans-serif",
+  "components": [
+    {
+      "id": "sticky_notes_button",
+      "type": "button_link",
+      "category": "navigation",
+      "title": "כפתור מעבר ללוח פתקים",
+      "signatureText": "מעבר ללוח פתקים",
+      "structure": {
+        "rootTag": "div",
+        "childTag": "a",
+        "icon": "📌",
+        "text": "מעבר ללוח פתקים"
+      },
+      "styles": {
+        "backgroundColor": "#007bff",
+        "hoverBackgroundColor": "#0056b3",
+        "textColor": "#ffffff",
+        "borderRadius": "50px",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "shadow": "0 4px 6px rgba(0,0,0,0.2)"
+      },
+      "behaviour": {
+        "target": "_blank",
+        "hoverScale": "1.05"
+      },
+      "tags": ["button", "external", "sticky", "navigation"]
+    },
+
+    {
+      "id": "literature_pink_block",
+      "type": "text_highlight_block",
+      "category": "literature",
+      "title": "קטע ספרות עם רקע ורוד",
+      "signatureText": "כיפה אדומה",
+      "structure": {
+        "rootTag": "div",
+        "children": ["p", "p"]
+      },
+      "styles": {
+        "backgroundColor": "#fff1f1",
+        "border": "1px solid #ffcccc",
+        "borderRadius": "15px",
+        "padding": "30px",
+        "lineHeight": "1.8",
+        "textAlign": "justify"
+      },
+      "semanticRole": "literature_block",
+      "tags": ["text", "highlight", "pink", "literature"]
+    },
+
+    {
+      "id": "poem_audio_block",
+      "type": "poem_audio",
+      "category": "poetry",
+      "title": "שיר עם אודיו ופירושי מילים",
+      "signatureText": "חוזה לך ברח",
+      "structure": {
+        "rootTag": "div",
+        "audio": true,
+        "tooltipWords": true,
+        "titleTag": "h1",
+        "paragraphs": "multiple"
+      },
+      "styles": {
+        "containerBackground": "#ffffff",
+        "borderRight": "6px solid #007bff",
+        "fontSizeBody": "19px",
+        "fontSizeTitle": "24px",
+        "shadow": "0 4px 15px rgba(0,0,0,0.05)"
+      },
+      "features": [
+        "audio_player",
+        "tooltip_explanation",
+        "title_block",
+        "credit_footer"
+      ],
+      "tags": ["poem", "audio", "tooltip", "literature"]
+    },
+
+    {
+      "id": "accordion_sources",
+      "type": "accordion",
+      "category": "references",
+      "title": "רשימת מקורות באקורדיון",
+      "signatureText": "רשימת מקורות",
+      "structure": {
+        "rootTag": "details",
+        "summaryIcon": "📚",
+        "list": true
+      },
+      "styles": {
+        "borderColor": "#007bff",
+        "summaryBackground": "#007bff",
+        "summaryTextColor": "#ffffff",
+        "borderRadius": "10px"
+      },
+      "semanticRole": "references",
+      "tags": ["accordion", "sources", "teacher"]
+    },
+
+    {
+      "id": "external_card_link",
+      "type": "external_card",
+      "category": "link",
+      "title": "כרטיס קישור חיצוני",
+      "signatureText": "שמואל הנגיד",
+      "structure": {
+        "rootTag": "a",
+        "icon": "📖",
+        "layout": "card"
+      },
+      "styles": {
+        "border": "2px solid #007bff",
+        "borderRadius": "12px",
+        "shadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "behaviour": {
+        "target": "_blank"
+      },
+      "tags": ["card", "external", "link", "library"]
+    },
+
+    {
+      "id": "video_embed_centered",
+      "type": "video_embed",
+      "category": "media",
+      "title": "סרטון ממורכז עם פינות עגולות",
+      "signatureText": "youtube embed",
+      "structure": {
+        "rootTag": "iframe",
+        "centered": true
+      },
+      "styles": {
+        "borderRadius": "12px",
+        "shadow": "0 4px 15px rgba(0,0,0,0.1)"
+      },
+      "features": ["iframe", "rounded", "centered"],
+      "tags": ["video", "media", "embed"]
+    }
+  ],
+
+  "roleHints": {
+    "poem": "poem_audio_block",
+    "literature": "literature_pink_block",
+    "references": "accordion_sources",
+    "video": "video_embed_centered",
+    "external": "external_card_link"
+  }
+}

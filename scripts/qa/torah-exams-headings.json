@@ -1,0 +1,10 @@
+{
+  "units": {
+    "torah": {
+      "name": "תורה ומצוות",
+      "section": 3,
+      "cmids": [1852744, 1852750, 1852759, 1852766, 1852771],
+      "source": "output/qa/live/tefila-torah-transfer-2026-10-14/torah-mitzvot"
+    }
+  }
+}

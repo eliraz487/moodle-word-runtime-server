@@ -1,0 +1,5114 @@
+{
+  "profiles": {
+    "literature": {
+      "worksheet": {
+        "cmid": "1838966",
+        "courseId": "16861",
+        "fieldCount": 115,
+        "inspectedAt": "2026-08-18T04:50:43.226Z",
+        "maxGrade": "100",
+        "name": "1. המשורר שצעד לבדו (בלילות הסתיו)",
+        "sections": [
+          {
+            "title": "הגדרות כלליות",
+            "fields": [
+              {
+                "displayValue": "1. המשורר שצעד לבדו (בלילות הסתיו)",
+                "kind": "text",
+                "label": "שם",
+                "name": "name"
+              },
+              {
+                "displayValue": "1 מקבץ ג' | צמד 3 בלילות הסתיו המשורר שצעד לבדו 🌱 פתיחה ומבוא 💡 הנחיות לביצוע השיעור 📓 תיעוד במחברת (בלוג) דיגיטלית • תיעוד: סכמו משימות ותובנות. הקפידו על כותרת ברורה: שם היצירה + שם השיעור. • מרחב אישי: רק אתם והמורה שותפים לכתיבה ולצפייה בתוצרי המחברת. • סיכום עצמאי: העתקת טקסט חסומה. סכמו במילים שלכם (ניתן לצטט מהיצירה עצמה). • ציון סופי: התוצרים במח…",
+                "kind": "editor",
+                "label": "הנחיה לבוחן",
+                "name": "introeditor[text]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+                "name": "showdescription"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+                "name": "coursecontentnotification"
+              }
+            ]
+          },
+          {
+            "title": "תחילת המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeopen[enabled]",
+                "name": "timeopen[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeopen[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeopen[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeopen[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeopen[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeopen[day]"
+              }
+            ]
+          },
+          {
+            "title": "סיום המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeclose[enabled]",
+                "name": "timeclose[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeclose[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeclose[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeclose[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeclose[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeclose[day]"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת זמן",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "timelimit[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "timelimit[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timelimit[enabled]",
+                "name": "timelimit[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "תזמון",
+            "fields": [
+              {
+                "displayValue": "נסיונות מענה שלא יוגשו לפני זמן סיום הבוחן, לא יכללו בהגשה",
+                "kind": "select",
+                "label": "לאחר שחלף זמן סיום הבוחן",
+                "name": "overduehandling"
+              }
+            ]
+          },
+          {
+            "title": "תקופת \"זמן-הארכה\"",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "graceperiod[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "graceperiod[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "graceperiod[enabled]",
+                "name": "graceperiod[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "ציונים",
+            "fields": [
+              {
+                "displayValue": "בלילות הסתיו",
+                "kind": "select",
+                "label": "שיוך פעילות זו לקטגוריית ציון",
+                "name": "gradecat"
+              },
+              {
+                "displayValue": "0.00",
+                "kind": "text",
+                "label": "ציון \"עובר\"",
+                "name": "gradepass"
+              },
+              {
+                "displayValue": "2",
+                "kind": "select",
+                "label": "מספר נסיונות מותרים",
+                "name": "attempts"
+              },
+              {
+                "displayValue": "נסיון מענה אחרון",
+                "kind": "select",
+                "label": "שיטת מתן ציונים",
+                "name": "grademethod"
+              },
+              {
+                "displayValue": "100",
+                "kind": "number",
+                "label": "ציון מרבי",
+                "name": "maxgrade"
+              }
+            ]
+          },
+          {
+            "title": "עמוד חדש",
+            "fields": [
+              {
+                "displayValue": "כל שאלה",
+                "kind": "select",
+                "label": "עמוד חדש",
+                "name": "questionsperpage"
+              }
+            ]
+          },
+          {
+            "title": "סידור השאלות בבוחן",
+            "fields": [
+              {
+                "displayValue": "חופשי",
+                "kind": "select",
+                "label": "שיטת ניווט",
+                "name": "navmethod"
+              },
+              {
+                "displayValue": "שמאל",
+                "kind": "select",
+                "label": "הצגת שאלות",
+                "name": "questionside"
+              }
+            ]
+          },
+          {
+            "title": "התנהגות השאלה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "ערבוב תשובות בשאלה",
+                "name": "shuffleanswers"
+              },
+              {
+                "displayValue": "דחיית משוב השאלה - לאחר הגשת הבוחן כולו",
+                "kind": "select",
+                "label": "מנגנון המשוב בשאלות",
+                "name": "preferredbehaviour"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "לאפשר לענות שוב בתוך אותו נסיון מענה",
+                "name": "canredoquestions"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "כל ניסיון מענה מתבסס על קודמו",
+                "name": "attemptonlast"
+              }
+            ]
+          },
+          {
+            "title": "במהלך נסיון המענה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptduring",
+                "name": "attemptduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessduring",
+                "name": "correctnessduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksduring",
+                "name": "maxmarksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksduring",
+                "name": "marksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackduring",
+                "name": "specificfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackduring",
+                "name": "generalfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerduring",
+                "name": "rightanswerduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackduring",
+                "name": "overallfeedbackduring"
+              }
+            ]
+          },
+          {
+            "title": "מיידית לאחר גמר הניסיון לפתירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptimmediately",
+                "name": "attemptimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessimmediately",
+                "name": "correctnessimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksimmediately",
+                "name": "maxmarksimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksimmediately",
+                "name": "marksimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackimmediately",
+                "name": "specificfeedbackimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackimmediately",
+                "name": "generalfeedbackimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerimmediately",
+                "name": "rightanswerimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackimmediately",
+                "name": "overallfeedbackimmediately"
+              }
+            ]
+          },
+          {
+            "title": "מאוחר יותר, כאשר הבוחן עדיין פתוח",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptopen",
+                "name": "attemptopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessopen",
+                "name": "correctnessopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksopen",
+                "name": "maxmarksopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksopen",
+                "name": "marksopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackopen",
+                "name": "specificfeedbackopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackopen",
+                "name": "generalfeedbackopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightansweropen",
+                "name": "rightansweropen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackopen",
+                "name": "overallfeedbackopen"
+              }
+            ]
+          },
+          {
+            "title": "לאחר סגירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptclosed",
+                "name": "attemptclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessclosed",
+                "name": "correctnessclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksclosed",
+                "name": "maxmarksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksclosed",
+                "name": "marksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackclosed",
+                "name": "specificfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackclosed",
+                "name": "generalfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerclosed",
+                "name": "rightanswerclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackclosed",
+                "name": "overallfeedbackclosed"
+              }
+            ]
+          },
+          {
+            "title": "תצוגה חזותית",
+            "fields": [
+              {
+                "displayValue": "ללא תמונה",
+                "kind": "select",
+                "label": "הצג תמונה של המשתמש",
+                "name": "showuserpicture"
+              },
+              {
+                "displayValue": "0",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציונים",
+                "name": "decimalpoints"
+              },
+              {
+                "displayValue": "בדומה לציונים הכוללים",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציוני השאלה",
+                "name": "questiondecimalpoints"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצגת משבצות במהלך נסיונות מענה הבוחן",
+                "name": "showblocks"
+              }
+            ]
+          },
+          {
+            "title": "Safe Exam Browser",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "Quit password",
+                "name": "seb_quitpassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions allowed",
+                "name": "seb_expressionsallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex allowed",
+                "name": "seb_regexallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions blocked",
+                "name": "seb_expressionsblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex blocked",
+                "name": "seb_regexblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Allowed browser exam keys",
+                "name": "seb_allowedbrowserexamkeys"
+              }
+            ]
+          },
+          {
+            "title": "הגבלות נוספות על נסיונות המענה",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "דרוש סיסמה",
+                "name": "moeworksheetspassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "דרוש כתובת רשת",
+                "name": "subnet"
+              },
+              {
+                "displayValue": "Full screen pop-up with some JavaScript security",
+                "kind": "select",
+                "label": "אבטחת דפדפן",
+                "name": "browsersecurity"
+              },
+              {
+                "displayValue": "not required",
+                "kind": "select",
+                "label": "Students cognisance of plagiarism policy",
+                "name": "honestycheckrequired"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow moeworksheets to be attempted offline using the mobile app",
+                "name": "allowofflineattempts"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין הניסיון הראשון לניסיון השני",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay1[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay1[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay1[enabled]",
+                "name": "delay1[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין נסיונות מאוחרים",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay2[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay2[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay2[enabled]",
+                "name": "delay2[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "הערכה מילולית מסכמת לבוחן",
+            "fields": [
+              {
+                "displayValue": "🏆 טווח 90% - 100% רב-אמן בפרשנות – כל הכבוד! ניכרת הבנה עמוקה ומרשימה של המידע. 💡 מומלץ להמשיך לתעד תובנות במחברת הדיגיטלית!",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[0][text]"
+              },
+              {
+                "displayValue": "89%",
+                "kind": "text",
+                "label": "גבול הציון",
+                "name": "feedbackboundaries[0]"
+              },
+              {
+                "displayValue": "🥇 טווח 75% - 89% קורא מעמיק – יישר כוח! חומרי הלמידה הובנו היטב. 💡 מומלץ לעיין שוב בטקסט ובמחברת כדי לבסס את הידע לקראת השלב הבא.",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[1][text]"
+              }
+            ]
+          },
+          {
+            "title": "הגדרות רכיב כלליות",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצג אשף בדיקת דף עבודה moe",
+                "name": "enablewizard"
+              },
+              {
+                "displayValue": "מוצג לסטודנטים בעמוד הראשי של הקורס",
+                "kind": "select",
+                "label": "זמינות",
+                "name": "visible"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+                "name": "cmidnumber"
+              },
+              {
+                "displayValue": "בררת־מחדל (מערכתית)",
+                "kind": "select",
+                "label": "שפת ממשק",
+                "name": "lang"
+              },
+              {
+                "displayValue": "אין קבוצות",
+                "kind": "select",
+                "label": "מצב קבוצה",
+                "name": "groupmode"
+              },
+              {
+                "displayValue": "אין",
+                "kind": "select",
+                "label": "אוסף קבוצות",
+                "name": "groupingid"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת גישה",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "הגבלות גישה",
+                "name": "availabilityconditionsjson"
+              }
+            ]
+          },
+          {
+            "title": "תנאים להשלמת פעילות",
+            "fields": [
+              {
+                "displayValue": "2",
+                "kind": "boolean",
+                "label": "מעקב השלמה",
+                "name": "completion"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "תלמידים חייבים לצפות בפעילות זו בכדי להשלים אותה",
+                "name": "completionview"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "completionminattemptsenabled",
+                "name": "completionminattemptsenabled"
+              },
+              {
+                "displayValue": "1",
+                "kind": "text",
+                "label": "completionminattempts",
+                "name": "completionminattempts"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "תלמידים חייבים לקבל ציון בכדי להשלים את הפעילות",
+                "name": "completionusegrade"
+              },
+              {
+                "displayValue": "0",
+                "kind": "boolean",
+                "label": "completionpassgrade",
+                "name": "completionpassgrade"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "או כאשר כל נסיונות המענה הזמינים הושלמו",
+                "name": "completionattemptsexhausted"
+              }
+            ]
+          },
+          {
+            "title": "מועד השלמה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "completionexpected[enabled]",
+                "name": "completionexpected[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "completionexpected[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "completionexpected[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "completionexpected[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "completionexpected[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "completionexpected[day]"
+              }
+            ]
+          },
+          {
+            "title": "תגים",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "תגים",
+                "name": "tags[]"
+              }
+            ]
+          },
+          {
+            "title": "מיומנויות",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "מיומנויות בקורס",
+                "name": "competencies[]"
+              },
+              {
+                "displayValue": "לא נדרשת אף פעולה",
+                "kind": "select",
+                "label": "בעת השלמת פעילות:",
+                "name": "competency_rule"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "Override existing competency grade when completed.",
+                "name": "override_grade"
+              }
+            ]
+          }
+        ],
+        "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1838966&return=1",
+        "sourceUrl": "https://artzi.lms.education.gov.il/mod/moeworksheets/view.php?id=1838966",
+        "moduleKind": "worksheet",
+        "moduleLabel": "דף עבודה",
+        "moduleName": "moeworksheets"
+      }
+    },
+    "hemed": {
+      "worksheet": {
+        "cmid": "1822865",
+        "courseId": "16829",
+        "fieldCount": 108,
+        "inspectedAt": "2026-08-18T04:50:47.686Z",
+        "maxGrade": "100",
+        "name": "1. על המשוררת (שירה מודרנית: גאווה)",
+        "sections": [
+          {
+            "title": "הגדרות כלליות",
+            "fields": [
+              {
+                "displayValue": "1. על המשוררת (שירה מודרנית: גאווה)",
+                "kind": "text",
+                "label": "שם",
+                "name": "name"
+              },
+              {
+                "displayValue": "1 גאווה על המשוררת 🌱 הקדמה ומבוא",
+                "kind": "editor",
+                "label": "הנחיה לבוחן",
+                "name": "introeditor[text]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+                "name": "showdescription"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+                "name": "coursecontentnotification"
+              }
+            ]
+          },
+          {
+            "title": "תחילת המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeopen[enabled]",
+                "name": "timeopen[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeopen[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeopen[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeopen[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeopen[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeopen[day]"
+              }
+            ]
+          },
+          {
+            "title": "סיום המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeclose[enabled]",
+                "name": "timeclose[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeclose[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeclose[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeclose[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeclose[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeclose[day]"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת זמן",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "timelimit[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "timelimit[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timelimit[enabled]",
+                "name": "timelimit[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "תזמון",
+            "fields": [
+              {
+                "displayValue": "נסיונות מענה שלא יוגשו לפני זמן סיום הבוחן, לא יכללו בהגשה",
+                "kind": "select",
+                "label": "לאחר שחלף זמן סיום הבוחן",
+                "name": "overduehandling"
+              }
+            ]
+          },
+          {
+            "title": "תקופת \"זמן-הארכה\"",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "graceperiod[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "graceperiod[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "graceperiod[enabled]",
+                "name": "graceperiod[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "ציונים",
+            "fields": [
+              {
+                "displayValue": "גאווה",
+                "kind": "select",
+                "label": "שיוך פעילות זו לקטגוריית ציון",
+                "name": "gradecat"
+              },
+              {
+                "displayValue": "0.00",
+                "kind": "text",
+                "label": "ציון \"עובר\"",
+                "name": "gradepass"
+              },
+              {
+                "displayValue": "אין הגבלה",
+                "kind": "select",
+                "label": "מספר נסיונות מותרים",
+                "name": "attempts"
+              },
+              {
+                "displayValue": "נסיון מענה אחרון",
+                "kind": "select",
+                "label": "שיטת מתן ציונים",
+                "name": "grademethod"
+              },
+              {
+                "displayValue": "100",
+                "kind": "number",
+                "label": "ציון מרבי",
+                "name": "maxgrade"
+              }
+            ]
+          },
+          {
+            "title": "עמוד חדש",
+            "fields": [
+              {
+                "displayValue": "כל שאלה",
+                "kind": "select",
+                "label": "עמוד חדש",
+                "name": "questionsperpage"
+              }
+            ]
+          },
+          {
+            "title": "סידור השאלות בבוחן",
+            "fields": [
+              {
+                "displayValue": "חופשי",
+                "kind": "select",
+                "label": "שיטת ניווט",
+                "name": "navmethod"
+              },
+              {
+                "displayValue": "שמאל",
+                "kind": "select",
+                "label": "הצגת שאלות",
+                "name": "questionside"
+              }
+            ]
+          },
+          {
+            "title": "התנהגות השאלה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "ערבוב תשובות בשאלה",
+                "name": "shuffleanswers"
+              },
+              {
+                "displayValue": "מצב מסתגל - מספר ניסיונות מענה לשאלה (ללא קנסות)",
+                "kind": "select",
+                "label": "מנגנון המשוב בשאלות",
+                "name": "preferredbehaviour"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "לאפשר לענות שוב בתוך אותו נסיון מענה",
+                "name": "canredoquestions"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "כל ניסיון מענה מתבסס על קודמו",
+                "name": "attemptonlast"
+              }
+            ]
+          },
+          {
+            "title": "במהלך נסיון המענה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptduring",
+                "name": "attemptduring"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessduring",
+                "name": "correctnessduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksduring",
+                "name": "maxmarksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksduring",
+                "name": "marksduring"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackduring",
+                "name": "specificfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackduring",
+                "name": "generalfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerduring",
+                "name": "rightanswerduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackduring",
+                "name": "overallfeedbackduring"
+              }
+            ]
+          },
+          {
+            "title": "מיידית לאחר גמר הניסיון לפתירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptimmediately",
+                "name": "attemptimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessimmediately",
+                "name": "correctnessimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksimmediately",
+                "name": "maxmarksimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksimmediately",
+                "name": "marksimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackimmediately",
+                "name": "specificfeedbackimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackimmediately",
+                "name": "generalfeedbackimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerimmediately",
+                "name": "rightanswerimmediately"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackimmediately",
+                "name": "overallfeedbackimmediately"
+              }
+            ]
+          },
+          {
+            "title": "מאוחר יותר, כאשר הבוחן עדיין פתוח",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptopen",
+                "name": "attemptopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessopen",
+                "name": "correctnessopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksopen",
+                "name": "maxmarksopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksopen",
+                "name": "marksopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackopen",
+                "name": "specificfeedbackopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackopen",
+                "name": "generalfeedbackopen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightansweropen",
+                "name": "rightansweropen"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackopen",
+                "name": "overallfeedbackopen"
+              }
+            ]
+          },
+          {
+            "title": "לאחר סגירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptclosed",
+                "name": "attemptclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessclosed",
+                "name": "correctnessclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksclosed",
+                "name": "maxmarksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksclosed",
+                "name": "marksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackclosed",
+                "name": "specificfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackclosed",
+                "name": "generalfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerclosed",
+                "name": "rightanswerclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackclosed",
+                "name": "overallfeedbackclosed"
+              }
+            ]
+          },
+          {
+            "title": "תצוגה חזותית",
+            "fields": [
+              {
+                "displayValue": "ללא תמונה",
+                "kind": "select",
+                "label": "הצג תמונה של המשתמש",
+                "name": "showuserpicture"
+              },
+              {
+                "displayValue": "0",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציונים",
+                "name": "decimalpoints"
+              },
+              {
+                "displayValue": "בדומה לציונים הכוללים",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציוני השאלה",
+                "name": "questiondecimalpoints"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצגת משבצות במהלך נסיונות מענה הבוחן",
+                "name": "showblocks"
+              }
+            ]
+          },
+          {
+            "title": "Safe Exam Browser",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "Quit password",
+                "name": "seb_quitpassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions allowed",
+                "name": "seb_expressionsallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex allowed",
+                "name": "seb_regexallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions blocked",
+                "name": "seb_expressionsblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex blocked",
+                "name": "seb_regexblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Allowed browser exam keys",
+                "name": "seb_allowedbrowserexamkeys"
+              }
+            ]
+          },
+          {
+            "title": "הגבלות נוספות על נסיונות המענה",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "דרוש סיסמה",
+                "name": "moeworksheetspassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "דרוש כתובת רשת",
+                "name": "subnet"
+              },
+              {
+                "displayValue": "ללא",
+                "kind": "select",
+                "label": "אבטחת דפדפן",
+                "name": "browsersecurity"
+              },
+              {
+                "displayValue": "not required",
+                "kind": "select",
+                "label": "Students cognisance of plagiarism policy",
+                "name": "honestycheckrequired"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow moeworksheets to be attempted offline using the mobile app",
+                "name": "allowofflineattempts"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין הניסיון הראשון לניסיון השני",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay1[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay1[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay1[enabled]",
+                "name": "delay1[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין נסיונות מאוחרים",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay2[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay2[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay2[enabled]",
+                "name": "delay2[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "הערכה מילולית מסכמת לבוחן",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[0][text]"
+              },
+              {
+                "displayValue": "89%",
+                "kind": "text",
+                "label": "גבול הציון",
+                "name": "feedbackboundaries[0]"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[1][text]"
+              }
+            ]
+          },
+          {
+            "title": "הגדרות רכיב כלליות",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצג אשף בדיקת דף עבודה moe",
+                "name": "enablewizard"
+              },
+              {
+                "displayValue": "מוצג לסטודנטים בעמוד הראשי של הקורס",
+                "kind": "select",
+                "label": "זמינות",
+                "name": "visible"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+                "name": "cmidnumber"
+              },
+              {
+                "displayValue": "בררת־מחדל (מערכתית)",
+                "kind": "select",
+                "label": "שפת ממשק",
+                "name": "lang"
+              },
+              {
+                "displayValue": "אין קבוצות",
+                "kind": "select",
+                "label": "מצב קבוצה",
+                "name": "groupmode"
+              },
+              {
+                "displayValue": "אין",
+                "kind": "select",
+                "label": "אוסף קבוצות",
+                "name": "groupingid"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת גישה",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "הגבלות גישה",
+                "name": "availabilityconditionsjson"
+              }
+            ]
+          },
+          {
+            "title": "מועד השלמה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "completionexpected[enabled]",
+                "name": "completionexpected[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "completionexpected[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "completionexpected[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "completionexpected[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "completionexpected[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "completionexpected[day]"
+              }
+            ]
+          },
+          {
+            "title": "תגים",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "תגים",
+                "name": "tags[]"
+              }
+            ]
+          },
+          {
+            "title": "מיומנויות",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "מיומנויות בקורס",
+                "name": "competencies[]"
+              },
+              {
+                "displayValue": "לא נדרשת אף פעולה",
+                "kind": "select",
+                "label": "בעת השלמת פעילות:",
+                "name": "competency_rule"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "Override existing competency grade when completed.",
+                "name": "override_grade"
+              }
+            ]
+          }
+        ],
+        "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1822865&return=1",
+        "sourceUrl": "https://artzi.lms.education.gov.il/mod/moeworksheets/view.php?id=1822865",
+        "moduleKind": "worksheet",
+        "moduleLabel": "דף עבודה",
+        "moduleName": "moeworksheets"
+      }
+    },
+    "bible": {
+      "worksheet": {
+        "cmid": "1839934",
+        "courseId": "16888",
+        "fieldCount": 120,
+        "inspectedAt": "2026-08-18T04:50:49.837Z",
+        "maxGrade": "100.00",
+        "name": "1.פרק א",
+        "sections": [
+          {
+            "title": "הגדרות כלליות",
+            "fields": [
+              {
+                "displayValue": "1.פרק א",
+                "kind": "text",
+                "label": "שם",
+                "name": "name"
+              },
+              {
+                "displayValue": "🌱 פתיחה ומבוא 1פרק א עזרא ונחמיה: פתיחה 📖",
+                "kind": "editor",
+                "label": "הנחיה לבוחן",
+                "name": "introeditor[text]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+                "name": "showdescription"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+                "name": "coursecontentnotification"
+              }
+            ]
+          },
+          {
+            "title": "תחילת המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeopen[enabled]",
+                "name": "timeopen[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeopen[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeopen[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeopen[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeopen[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeopen[day]"
+              }
+            ]
+          },
+          {
+            "title": "סיום המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeclose[enabled]",
+                "name": "timeclose[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeclose[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeclose[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeclose[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeclose[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeclose[day]"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת זמן",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "timelimit[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "timelimit[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timelimit[enabled]",
+                "name": "timelimit[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "תזמון",
+            "fields": [
+              {
+                "displayValue": "הגשה אוטומטית של נסיונות מענה פתוחים",
+                "kind": "select",
+                "label": "לאחר שחלף זמן סיום הבוחן",
+                "name": "overduehandling"
+              }
+            ]
+          },
+          {
+            "title": "תקופת \"זמן-הארכה\"",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "graceperiod[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "graceperiod[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "graceperiod[enabled]",
+                "name": "graceperiod[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "ציונים",
+            "fields": [
+              {
+                "displayValue": "קורס",
+                "kind": "select",
+                "label": "שיוך פעילות זו לקטגוריית ציון",
+                "name": "gradecat"
+              },
+              {
+                "displayValue": "0.00",
+                "kind": "text",
+                "label": "ציון \"עובר\"",
+                "name": "gradepass"
+              },
+              {
+                "displayValue": "אין הגבלה",
+                "kind": "select",
+                "label": "מספר נסיונות מותרים",
+                "name": "attempts"
+              },
+              {
+                "displayValue": "הציון הגבוה ביותר",
+                "kind": "select",
+                "label": "שיטת מתן ציונים",
+                "name": "grademethod"
+              },
+              {
+                "displayValue": "100.00",
+                "kind": "number",
+                "label": "ציון מרבי",
+                "name": "maxgrade"
+              }
+            ]
+          },
+          {
+            "title": "עמוד חדש",
+            "fields": [
+              {
+                "displayValue": "כל שאלה",
+                "kind": "select",
+                "label": "עמוד חדש",
+                "name": "questionsperpage"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "repaginatenow",
+                "name": "repaginatenow"
+              }
+            ]
+          },
+          {
+            "title": "סידור השאלות בבוחן",
+            "fields": [
+              {
+                "displayValue": "חופשי",
+                "kind": "select",
+                "label": "שיטת ניווט",
+                "name": "navmethod"
+              },
+              {
+                "displayValue": "ימין",
+                "kind": "select",
+                "label": "הצגת שאלות",
+                "name": "questionside"
+              }
+            ]
+          },
+          {
+            "title": "התנהגות השאלה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "ערבוב תשובות בשאלה",
+                "name": "shuffleanswers"
+              },
+              {
+                "displayValue": "דחיית משוב השאלה - לאחר הגשת הבוחן כולו",
+                "kind": "select",
+                "label": "מנגנון המשוב בשאלות",
+                "name": "preferredbehaviour"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "לאפשר לענות שוב בתוך אותו נסיון מענה",
+                "name": "canredoquestions"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "כל ניסיון מענה מתבסס על קודמו",
+                "name": "attemptonlast"
+              }
+            ]
+          },
+          {
+            "title": "במהלך נסיון המענה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptduring",
+                "name": "attemptduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessduring",
+                "name": "correctnessduring"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksduring",
+                "name": "maxmarksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksduring",
+                "name": "marksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackduring",
+                "name": "specificfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackduring",
+                "name": "generalfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerduring",
+                "name": "rightanswerduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackduring",
+                "name": "overallfeedbackduring"
+              }
+            ]
+          },
+          {
+            "title": "מיידית לאחר גמר הניסיון לפתירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptimmediately",
+                "name": "attemptimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessimmediately",
+                "name": "correctnessimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksimmediately",
+                "name": "maxmarksimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "marksimmediately",
+                "name": "marksimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackimmediately",
+                "name": "specificfeedbackimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "generalfeedbackimmediately",
+                "name": "generalfeedbackimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "rightanswerimmediately",
+                "name": "rightanswerimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackimmediately",
+                "name": "overallfeedbackimmediately"
+              }
+            ]
+          },
+          {
+            "title": "מאוחר יותר, כאשר הבוחן עדיין פתוח",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptopen",
+                "name": "attemptopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessopen",
+                "name": "correctnessopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksopen",
+                "name": "maxmarksopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "marksopen",
+                "name": "marksopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackopen",
+                "name": "specificfeedbackopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "generalfeedbackopen",
+                "name": "generalfeedbackopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "rightansweropen",
+                "name": "rightansweropen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackopen",
+                "name": "overallfeedbackopen"
+              }
+            ]
+          },
+          {
+            "title": "לאחר סגירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptclosed",
+                "name": "attemptclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessclosed",
+                "name": "correctnessclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksclosed",
+                "name": "maxmarksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksclosed",
+                "name": "marksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackclosed",
+                "name": "specificfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackclosed",
+                "name": "generalfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerclosed",
+                "name": "rightanswerclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackclosed",
+                "name": "overallfeedbackclosed"
+              }
+            ]
+          },
+          {
+            "title": "תצוגה חזותית",
+            "fields": [
+              {
+                "displayValue": "ללא תמונה",
+                "kind": "select",
+                "label": "הצג תמונה של המשתמש",
+                "name": "showuserpicture"
+              },
+              {
+                "displayValue": "2",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציונים",
+                "name": "decimalpoints"
+              },
+              {
+                "displayValue": "בדומה לציונים הכוללים",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציוני השאלה",
+                "name": "questiondecimalpoints"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "הצגת משבצות במהלך נסיונות מענה הבוחן",
+                "name": "showblocks"
+              }
+            ]
+          },
+          {
+            "title": "Safe Exam Browser",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Require the use of Safe Exam Browser",
+                "name": "seb_requiresafeexambrowser"
+              },
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "Safe Exam Browser config template",
+                "name": "seb_templateid"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show Safe Exam Browser download button",
+                "name": "seb_showsebdownloadlink"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "Show Exit Safe Exam Browser button, configured with this quit link",
+                "name": "seb_linkquitseb"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Ask user to confirm quitting",
+                "name": "seb_userconfirmquit"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Enable quitting of SEB",
+                "name": "seb_allowuserquitseb"
+              },
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "Quit password",
+                "name": "seb_quitpassword"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Enable reload in exam",
+                "name": "seb_allowreloadinexam"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show SEB task bar",
+                "name": "seb_showsebtaskbar"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show reload button",
+                "name": "seb_showreloadbutton"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "date",
+                "label": "Show time",
+                "name": "seb_showtime"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show keyboard layout",
+                "name": "seb_showkeyboardlayout"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Show Wi-Fi control",
+                "name": "seb_showwificontrol"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable audio controls",
+                "name": "seb_enableaudiocontrol"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Mute on startup",
+                "name": "seb_muteonstartup"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow browser access to camera",
+                "name": "seb_allowcapturecamera"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow browser access to microphone",
+                "name": "seb_allowcapturemicrophone"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable spell checking",
+                "name": "seb_allowspellchecking"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable URL filtering",
+                "name": "seb_activateurlfiltering"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Filter also embedded content",
+                "name": "seb_filterembeddedcontent"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions allowed",
+                "name": "seb_expressionsallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex allowed",
+                "name": "seb_regexallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions blocked",
+                "name": "seb_expressionsblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex blocked",
+                "name": "seb_regexblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Allowed browser exam keys",
+                "name": "seb_allowedbrowserexamkeys"
+              }
+            ]
+          },
+          {
+            "title": "הגבלות נוספות על נסיונות המענה",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "דרוש סיסמה",
+                "name": "moeworksheetspassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "דרוש כתובת רשת",
+                "name": "subnet"
+              },
+              {
+                "displayValue": "ללא",
+                "kind": "select",
+                "label": "אבטחת דפדפן",
+                "name": "browsersecurity"
+              },
+              {
+                "displayValue": "not required",
+                "kind": "select",
+                "label": "Students cognisance of plagiarism policy",
+                "name": "honestycheckrequired"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow moeworksheets to be attempted offline using the mobile app",
+                "name": "allowofflineattempts"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין הניסיון הראשון לניסיון השני",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay1[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay1[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay1[enabled]",
+                "name": "delay1[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין נסיונות מאוחרים",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay2[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay2[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay2[enabled]",
+                "name": "delay2[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "הערכה מילולית מסכמת לבוחן",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[0][text]"
+              }
+            ]
+          },
+          {
+            "title": "הגדרות רכיב כלליות",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצג אשף בדיקת דף עבודה moe",
+                "name": "enablewizard"
+              },
+              {
+                "displayValue": "מוצג לסטודנטים בעמוד הראשי של הקורס",
+                "kind": "select",
+                "label": "זמינות",
+                "name": "visible"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+                "name": "cmidnumber"
+              },
+              {
+                "displayValue": "בררת־מחדל (מערכתית)",
+                "kind": "select",
+                "label": "שפת ממשק",
+                "name": "lang"
+              },
+              {
+                "displayValue": "אין קבוצות",
+                "kind": "select",
+                "label": "מצב קבוצה",
+                "name": "groupmode"
+              },
+              {
+                "displayValue": "אין",
+                "kind": "select",
+                "label": "אוסף קבוצות",
+                "name": "groupingid"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת גישה",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "הגבלות גישה",
+                "name": "availabilityconditionsjson"
+              }
+            ]
+          },
+          {
+            "title": "תגים",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "תגים",
+                "name": "tags[]"
+              }
+            ]
+          },
+          {
+            "title": "מיומנויות",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "מיומנויות בקורס",
+                "name": "competencies[]"
+              },
+              {
+                "displayValue": "לא נדרשת אף פעולה",
+                "kind": "select",
+                "label": "בעת השלמת פעילות:",
+                "name": "competency_rule"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "Override existing competency grade when completed.",
+                "name": "override_grade"
+              }
+            ]
+          }
+        ],
+        "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1839934&return=1",
+        "sourceUrl": "https://artzi.lms.education.gov.il/mod/moeworksheets/view.php?id=1839934",
+        "moduleKind": "worksheet",
+        "moduleLabel": "דף עבודה",
+        "moduleName": "moeworksheets"
+      }
+    },
+    "toshba": {
+      "worksheet": {
+        "cmid": "1843922",
+        "courseId": "16845",
+        "fieldCount": 120,
+        "inspectedAt": "2026-08-18T04:50:51.847Z",
+        "maxGrade": "100.00",
+        "name": "1.מבוא: ברכות ו, א",
+        "sections": [
+          {
+            "title": "הגדרות כלליות",
+            "fields": [
+              {
+                "displayValue": "1.מבוא: ברכות ו, א",
+                "kind": "text",
+                "label": "שם",
+                "name": "name"
+              },
+              {
+                "displayValue": "1 ברכות מבוא: ברכות ו, א משנה ברכות פרק ו, משנה א מה נלמד היום: בשיעור זה נפתח בנושא ברכות במסכת ברכות. בחלק הראשון של השיעור נלמד על מטרת הברכות ועל סוגי הברכות השונים, ולאחר מכן נלמד את המשנה בפרק ו' משנה א' העוסקת בברכות \"פרי העץ\", \"פרי האדמה\" ו\"שהכול\".",
+                "kind": "editor",
+                "label": "הנחיה לבוחן",
+                "name": "introeditor[text]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+                "name": "showdescription"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+                "name": "coursecontentnotification"
+              }
+            ]
+          },
+          {
+            "title": "תחילת המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeopen[enabled]",
+                "name": "timeopen[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeopen[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeopen[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeopen[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeopen[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeopen[day]"
+              }
+            ]
+          },
+          {
+            "title": "סיום המשימה",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timeclose[enabled]",
+                "name": "timeclose[enabled]"
+              },
+              {
+                "displayValue": "50",
+                "kind": "date",
+                "label": "דקה",
+                "name": "timeclose[minute]"
+              },
+              {
+                "displayValue": "07",
+                "kind": "date",
+                "label": "שעה",
+                "name": "timeclose[hour]"
+              },
+              {
+                "displayValue": "2026",
+                "kind": "date",
+                "label": "שנה",
+                "name": "timeclose[year]"
+              },
+              {
+                "displayValue": "אוגוסט",
+                "kind": "date",
+                "label": "חודש",
+                "name": "timeclose[month]"
+              },
+              {
+                "displayValue": "18",
+                "kind": "date",
+                "label": "יום",
+                "name": "timeclose[day]"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת זמן",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "timelimit[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "timelimit[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "timelimit[enabled]",
+                "name": "timelimit[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "תזמון",
+            "fields": [
+              {
+                "displayValue": "הגשה אוטומטית של נסיונות מענה פתוחים",
+                "kind": "select",
+                "label": "לאחר שחלף זמן סיום הבוחן",
+                "name": "overduehandling"
+              }
+            ]
+          },
+          {
+            "title": "תקופת \"זמן-הארכה\"",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "graceperiod[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "graceperiod[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "graceperiod[enabled]",
+                "name": "graceperiod[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "ציונים",
+            "fields": [
+              {
+                "displayValue": "קורס",
+                "kind": "select",
+                "label": "שיוך פעילות זו לקטגוריית ציון",
+                "name": "gradecat"
+              },
+              {
+                "displayValue": "0.00",
+                "kind": "text",
+                "label": "ציון \"עובר\"",
+                "name": "gradepass"
+              },
+              {
+                "displayValue": "אין הגבלה",
+                "kind": "select",
+                "label": "מספר נסיונות מותרים",
+                "name": "attempts"
+              },
+              {
+                "displayValue": "הציון הגבוה ביותר",
+                "kind": "select",
+                "label": "שיטת מתן ציונים",
+                "name": "grademethod"
+              },
+              {
+                "displayValue": "100.00",
+                "kind": "number",
+                "label": "ציון מרבי",
+                "name": "maxgrade"
+              }
+            ]
+          },
+          {
+            "title": "עמוד חדש",
+            "fields": [
+              {
+                "displayValue": "כל שאלה",
+                "kind": "select",
+                "label": "עמוד חדש",
+                "name": "questionsperpage"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "repaginatenow",
+                "name": "repaginatenow"
+              }
+            ]
+          },
+          {
+            "title": "סידור השאלות בבוחן",
+            "fields": [
+              {
+                "displayValue": "חופשי",
+                "kind": "select",
+                "label": "שיטת ניווט",
+                "name": "navmethod"
+              },
+              {
+                "displayValue": "שמאל",
+                "kind": "select",
+                "label": "הצגת שאלות",
+                "name": "questionside"
+              }
+            ]
+          },
+          {
+            "title": "התנהגות השאלה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "ערבוב תשובות בשאלה",
+                "name": "shuffleanswers"
+              },
+              {
+                "displayValue": "דחיית משוב השאלה - לאחר הגשת הבוחן כולו",
+                "kind": "select",
+                "label": "מנגנון המשוב בשאלות",
+                "name": "preferredbehaviour"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "לאפשר לענות שוב בתוך אותו נסיון מענה",
+                "name": "canredoquestions"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "כל ניסיון מענה מתבסס על קודמו",
+                "name": "attemptonlast"
+              }
+            ]
+          },
+          {
+            "title": "במהלך נסיון המענה",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptduring",
+                "name": "attemptduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessduring",
+                "name": "correctnessduring"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksduring",
+                "name": "maxmarksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksduring",
+                "name": "marksduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackduring",
+                "name": "specificfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackduring",
+                "name": "generalfeedbackduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerduring",
+                "name": "rightanswerduring"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackduring",
+                "name": "overallfeedbackduring"
+              }
+            ]
+          },
+          {
+            "title": "מיידית לאחר גמר הניסיון לפתירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptimmediately",
+                "name": "attemptimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessimmediately",
+                "name": "correctnessimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksimmediately",
+                "name": "maxmarksimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "marksimmediately",
+                "name": "marksimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackimmediately",
+                "name": "specificfeedbackimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "generalfeedbackimmediately",
+                "name": "generalfeedbackimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "rightanswerimmediately",
+                "name": "rightanswerimmediately"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackimmediately",
+                "name": "overallfeedbackimmediately"
+              }
+            ]
+          },
+          {
+            "title": "מאוחר יותר, כאשר הבוחן עדיין פתוח",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "attemptopen",
+                "name": "attemptopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "correctnessopen",
+                "name": "correctnessopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "maxmarksopen",
+                "name": "maxmarksopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "marksopen",
+                "name": "marksopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "specificfeedbackopen",
+                "name": "specificfeedbackopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "generalfeedbackopen",
+                "name": "generalfeedbackopen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "rightansweropen",
+                "name": "rightansweropen"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "boolean",
+                "label": "overallfeedbackopen",
+                "name": "overallfeedbackopen"
+              }
+            ]
+          },
+          {
+            "title": "לאחר סגירת הבוחן",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "attemptclosed",
+                "name": "attemptclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "correctnessclosed",
+                "name": "correctnessclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "maxmarksclosed",
+                "name": "maxmarksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "marksclosed",
+                "name": "marksclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "specificfeedbackclosed",
+                "name": "specificfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "generalfeedbackclosed",
+                "name": "generalfeedbackclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "rightanswerclosed",
+                "name": "rightanswerclosed"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "overallfeedbackclosed",
+                "name": "overallfeedbackclosed"
+              }
+            ]
+          },
+          {
+            "title": "תצוגה חזותית",
+            "fields": [
+              {
+                "displayValue": "ללא תמונה",
+                "kind": "select",
+                "label": "הצג תמונה של המשתמש",
+                "name": "showuserpicture"
+              },
+              {
+                "displayValue": "2",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציונים",
+                "name": "decimalpoints"
+              },
+              {
+                "displayValue": "בדומה לציונים הכוללים",
+                "kind": "select",
+                "label": "מקומות עשרוניים בציוני השאלה",
+                "name": "questiondecimalpoints"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "הצגת משבצות במהלך נסיונות מענה הבוחן",
+                "name": "showblocks"
+              }
+            ]
+          },
+          {
+            "title": "Safe Exam Browser",
+            "fields": [
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Require the use of Safe Exam Browser",
+                "name": "seb_requiresafeexambrowser"
+              },
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "Safe Exam Browser config template",
+                "name": "seb_templateid"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show Safe Exam Browser download button",
+                "name": "seb_showsebdownloadlink"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "Show Exit Safe Exam Browser button, configured with this quit link",
+                "name": "seb_linkquitseb"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Ask user to confirm quitting",
+                "name": "seb_userconfirmquit"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Enable quitting of SEB",
+                "name": "seb_allowuserquitseb"
+              },
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "Quit password",
+                "name": "seb_quitpassword"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Enable reload in exam",
+                "name": "seb_allowreloadinexam"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show SEB task bar",
+                "name": "seb_showsebtaskbar"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show reload button",
+                "name": "seb_showreloadbutton"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "date",
+                "label": "Show time",
+                "name": "seb_showtime"
+              },
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "Show keyboard layout",
+                "name": "seb_showkeyboardlayout"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Show Wi-Fi control",
+                "name": "seb_showwificontrol"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable audio controls",
+                "name": "seb_enableaudiocontrol"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Mute on startup",
+                "name": "seb_muteonstartup"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow browser access to camera",
+                "name": "seb_allowcapturecamera"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow browser access to microphone",
+                "name": "seb_allowcapturemicrophone"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable spell checking",
+                "name": "seb_allowspellchecking"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Enable URL filtering",
+                "name": "seb_activateurlfiltering"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Filter also embedded content",
+                "name": "seb_filterembeddedcontent"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions allowed",
+                "name": "seb_expressionsallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex allowed",
+                "name": "seb_regexallowed"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Expressions blocked",
+                "name": "seb_expressionsblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Regex blocked",
+                "name": "seb_regexblocked"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "Allowed browser exam keys",
+                "name": "seb_allowedbrowserexamkeys"
+              }
+            ]
+          },
+          {
+            "title": "הגבלות נוספות על נסיונות המענה",
+            "fields": [
+              {
+                "displayValue": "לא מוגדרת",
+                "kind": "password",
+                "label": "דרוש סיסמה",
+                "name": "moeworksheetspassword"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "דרוש כתובת רשת",
+                "name": "subnet"
+              },
+              {
+                "displayValue": "ללא",
+                "kind": "select",
+                "label": "אבטחת דפדפן",
+                "name": "browsersecurity"
+              },
+              {
+                "displayValue": "not required",
+                "kind": "select",
+                "label": "Students cognisance of plagiarism policy",
+                "name": "honestycheckrequired"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "select",
+                "label": "Allow moeworksheets to be attempted offline using the mobile app",
+                "name": "allowofflineattempts"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין הניסיון הראשון לניסיון השני",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay1[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay1[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay1[enabled]",
+                "name": "delay1[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "חייב השהיה בין נסיונות מאוחרים",
+            "fields": [
+              {
+                "displayValue": "0",
+                "kind": "text",
+                "label": "זמן",
+                "name": "delay2[number]"
+              },
+              {
+                "displayValue": "דקות",
+                "kind": "date",
+                "label": "יחידת זמן",
+                "name": "delay2[timeunit]"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "delay2[enabled]",
+                "name": "delay2[enabled]"
+              }
+            ]
+          },
+          {
+            "title": "הערכה מילולית מסכמת לבוחן",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "משוב",
+                "name": "feedbacktext[0][text]"
+              }
+            ]
+          },
+          {
+            "title": "הגדרות רכיב כלליות",
+            "fields": [
+              {
+                "displayValue": "כן",
+                "kind": "select",
+                "label": "הצג אשף בדיקת דף עבודה moe",
+                "name": "enablewizard"
+              },
+              {
+                "displayValue": "מוצג לסטודנטים בעמוד הראשי של הקורס",
+                "kind": "select",
+                "label": "זמינות",
+                "name": "visible"
+              },
+              {
+                "displayValue": "ריק",
+                "kind": "text",
+                "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+                "name": "cmidnumber"
+              },
+              {
+                "displayValue": "בררת־מחדל (מערכתית)",
+                "kind": "select",
+                "label": "שפת ממשק",
+                "name": "lang"
+              },
+              {
+                "displayValue": "אין קבוצות",
+                "kind": "select",
+                "label": "מצב קבוצה",
+                "name": "groupmode"
+              },
+              {
+                "displayValue": "אין",
+                "kind": "select",
+                "label": "אוסף קבוצות",
+                "name": "groupingid"
+              }
+            ]
+          },
+          {
+            "title": "הגבלת גישה",
+            "fields": [
+              {
+                "displayValue": "ריק",
+                "kind": "editor",
+                "label": "הגבלות גישה",
+                "name": "availabilityconditionsjson"
+              }
+            ]
+          },
+          {
+            "title": "תגים",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "תגים",
+                "name": "tags[]"
+              }
+            ]
+          },
+          {
+            "title": "מיומנויות",
+            "fields": [
+              {
+                "displayValue": "לא נבחר",
+                "kind": "select",
+                "label": "מיומנויות בקורס",
+                "name": "competencies[]"
+              },
+              {
+                "displayValue": "לא נדרשת אף פעולה",
+                "kind": "select",
+                "label": "בעת השלמת פעילות:",
+                "name": "competency_rule"
+              },
+              {
+                "displayValue": "לא",
+                "kind": "boolean",
+                "label": "Override existing competency grade when completed.",
+                "name": "override_grade"
+              }
+            ]
+          }
+        ],
+        "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1843922&return=1",
+        "sourceUrl": "https://artzi.lms.education.gov.il/mod/moeworksheets/view.php?id=1843922",
+        "moduleKind": "worksheet",
+        "moduleLabel": "דף עבודה",
+        "moduleName": "moeworksheets"
+      }
+    }
+  },
+  "shared": {
+    "book": {
+      "cmid": "1843396",
+      "courseId": "16861",
+      "fieldCount": 22,
+      "inspectedAt": "2026-08-18T04:50:29.133Z",
+      "maxGrade": null,
+      "moduleKind": "book",
+      "moduleLabel": "ספר",
+      "moduleName": "book",
+      "name": "מדריך למורה - הרחובות ממריאים לאט (ספר)",
+      "sections": [
+        {
+          "title": "הגדרות כלליות",
+          "fields": [
+            {
+              "displayValue": "מדריך למורה - הרחובות ממריאים לאט (ספר)",
+              "kind": "text",
+              "label": "שם",
+              "name": "name"
+            },
+            {
+              "displayValue": "מדריך למורה ותשובות למורה עבור דפי העבודה של היצירה הרחובות ממריאים לאט / דוד אביטן.",
+              "kind": "editor",
+              "label": "הנחיה לפעילות",
+              "name": "introeditor[text]"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+              "name": "showdescription"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+              "name": "coursecontentnotification"
+            }
+          ]
+        },
+        {
+          "title": "תצוגה חזותית",
+          "fields": [
+            {
+              "displayValue": "מספרים",
+              "kind": "select",
+              "label": "תסדיר הפרק",
+              "name": "numbering"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "כותרות מותאמות אישית",
+              "name": "customtitles"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות רכיב כלליות",
+          "fields": [
+            {
+              "displayValue": "מוצג לסטודנטים בעמוד הראשי של הקורס",
+              "kind": "select",
+              "label": "זמינות",
+              "name": "visible"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+              "name": "cmidnumber"
+            },
+            {
+              "displayValue": "בררת־מחדל (מערכתית)",
+              "kind": "select",
+              "label": "שפת ממשק",
+              "name": "lang"
+            }
+          ]
+        },
+        {
+          "title": "הגבלת גישה",
+          "fields": [
+            {
+              "displayValue": "ריק",
+              "kind": "editor",
+              "label": "הגבלות גישה",
+              "name": "availabilityconditionsjson"
+            }
+          ]
+        },
+        {
+          "title": "תנאים להשלמת פעילות",
+          "fields": [
+            {
+              "displayValue": "0",
+              "kind": "boolean",
+              "label": "מעקב השלמה",
+              "name": "completion"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "תלמידים חייבים לצפות בפעילות זו בכדי להשלים אותה",
+              "name": "completionview"
+            }
+          ]
+        },
+        {
+          "title": "מועד השלמה",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionexpected[enabled]",
+              "name": "completionexpected[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "completionexpected[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "completionexpected[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "completionexpected[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "completionexpected[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "completionexpected[day]"
+            }
+          ]
+        },
+        {
+          "title": "תגים",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "תגים",
+              "name": "tags[]"
+            }
+          ]
+        },
+        {
+          "title": "מיומנויות",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "מיומנויות בקורס",
+              "name": "competencies[]"
+            },
+            {
+              "displayValue": "לא נדרשת אף פעולה",
+              "kind": "select",
+              "label": "בעת השלמת פעילות:",
+              "name": "competency_rule"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "Override existing competency grade when completed.",
+              "name": "override_grade"
+            }
+          ]
+        }
+      ],
+      "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1843396&return=1",
+      "sourceUrl": "https://artzi.lms.education.gov.il/mod/book/view.php?id=1843396"
+    },
+    "choice": {
+      "cmid": "1823009",
+      "courseId": "16829",
+      "fieldCount": 51,
+      "inspectedAt": "2026-08-18T04:50:31.967Z",
+      "maxGrade": null,
+      "moduleKind": "choice",
+      "moduleLabel": "סקר בחירה",
+      "moduleName": "choice",
+      "name": "2. סקר: בין יהירות לענוה (שירה מודרנית: גאווה)",
+      "sections": [
+        {
+          "title": "הגדרות כלליות",
+          "fields": [
+            {
+              "displayValue": "2. סקר: בין יהירות לענוה (שירה מודרנית: גאווה)",
+              "kind": "text",
+              "label": "שם שאלת־סקר",
+              "name": "name"
+            },
+            {
+              "displayValue": "3. האם לדעתכם למילה גאווה יש הקשר יותר חיובי או יותר שלילי? לאחר מענה יש לחזור לשיעור",
+              "kind": "editor",
+              "label": "תיאור",
+              "name": "introeditor[text]"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+              "name": "showdescription"
+            },
+            {
+              "displayValue": "הצגה במאוזן",
+              "kind": "select",
+              "label": "אופן תצוגת אפשרויות",
+              "name": "display"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+              "name": "coursecontentnotification"
+            }
+          ]
+        },
+        {
+          "title": "אפשרויות",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "date",
+              "label": "אפשר לעדכן את הבחירה",
+              "name": "allowupdate"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הגבלת מספר תשובות לכל בחירה",
+              "name": "limitanswers"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הצגת אפשרויות זמינות",
+              "name": "showavailable"
+            },
+            {
+              "displayValue": "הקשר חיובי",
+              "kind": "text",
+              "label": "אפשרות 1",
+              "name": "option[0]"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "הגבלת מספר בחירות מיירבית עבור:1",
+              "name": "limit[0]"
+            },
+            {
+              "displayValue": "הקשר שלילי",
+              "kind": "text",
+              "label": "אפשרות 2",
+              "name": "option[1]"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "הגבלת מספר בחירות מיירבית עבור:2",
+              "name": "limit[1]"
+            },
+            {
+              "displayValue": "גם חיובי וגם שלילי באותה מידה",
+              "kind": "text",
+              "label": "אפשרות 3",
+              "name": "option[2]"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "הגבלת מספר בחירות מיירבית עבור:3",
+              "name": "limit[2]"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "אפשרות 4",
+              "name": "option[3]"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "הגבלת מספר בחירות מיירבית עבור:4",
+              "name": "limit[3]"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "אפשרות 5",
+              "name": "option[4]"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "הגבלת מספר בחירות מיירבית עבור:5",
+              "name": "limit[4]"
+            }
+          ]
+        },
+        {
+          "title": "איפשור תגובות החל מ",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "timeopen[enabled]",
+              "name": "timeopen[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "timeopen[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "timeopen[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "timeopen[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "timeopen[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "timeopen[day]"
+            }
+          ]
+        },
+        {
+          "title": "אפשר תגובות עד",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "timeclose[enabled]",
+              "name": "timeclose[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "timeclose[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "timeclose[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "timeclose[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "timeclose[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "timeclose[day]"
+            }
+          ]
+        },
+        {
+          "title": "זמינות",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת \"תצוגה מקדימה\"",
+              "name": "showpreview"
+            }
+          ]
+        },
+        {
+          "title": "תוצאות",
+          "fields": [
+            {
+              "displayValue": "הצגת התוצאות לתלמיד לאחר ניסיון המענה",
+              "kind": "select",
+              "label": "פרסום תוצאות",
+              "name": "showresults"
+            },
+            {
+              "displayValue": "פרסם תוצאות אנונימיות, אל תראה את שמות התלמידים",
+              "kind": "select",
+              "label": "פרטיות התוצאות",
+              "name": "publish"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הצגת עמודה ל: \"לא-נענו\"",
+              "name": "showunanswered"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הכללת תגובות ממשתמשים לא פעילים או מושהים",
+              "name": "includeinactive"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות רכיב כלליות",
+          "fields": [
+            {
+              "displayValue": "זמין לסטודנטים, אך אינו מוצג בעמוד הראשי של הקורס",
+              "kind": "select",
+              "label": "זמינות",
+              "name": "visible"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+              "name": "cmidnumber"
+            },
+            {
+              "displayValue": "בררת־מחדל (מערכתית)",
+              "kind": "select",
+              "label": "שפת ממשק",
+              "name": "lang"
+            },
+            {
+              "displayValue": "אין קבוצות",
+              "kind": "select",
+              "label": "מצב קבוצה",
+              "name": "groupmode"
+            },
+            {
+              "displayValue": "אין",
+              "kind": "select",
+              "label": "אוסף קבוצות",
+              "name": "groupingid"
+            }
+          ]
+        },
+        {
+          "title": "הגבלת גישה",
+          "fields": [
+            {
+              "displayValue": "ריק",
+              "kind": "editor",
+              "label": "הגבלות גישה",
+              "name": "availabilityconditionsjson"
+            }
+          ]
+        },
+        {
+          "title": "מועד השלמה",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionexpected[enabled]",
+              "name": "completionexpected[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "completionexpected[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "completionexpected[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "completionexpected[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "completionexpected[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "completionexpected[day]"
+            }
+          ]
+        },
+        {
+          "title": "תגים",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "תגים",
+              "name": "tags[]"
+            }
+          ]
+        },
+        {
+          "title": "מיומנויות",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "מיומנויות בקורס",
+              "name": "competencies[]"
+            },
+            {
+              "displayValue": "לא נדרשת אף פעולה",
+              "kind": "select",
+              "label": "בעת השלמת פעילות:",
+              "name": "competency_rule"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "Override existing competency grade when completed.",
+              "name": "override_grade"
+            }
+          ]
+        }
+      ],
+      "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1823009&return=1",
+      "sourceUrl": "https://artzi.lms.education.gov.il/mod/choice/view.php?id=1823009"
+    },
+    "forum": {
+      "cmid": "1823114",
+      "courseId": "16829",
+      "fieldCount": 77,
+      "inspectedAt": "2026-08-18T04:50:34.510Z",
+      "maxGrade": null,
+      "moduleKind": "forum",
+      "moduleLabel": "פורום",
+      "moduleName": "forum",
+      "name": "4. פורום: תמונת הסלעים בשיר (שירה מודרנית: גאווה)",
+      "sections": [
+        {
+          "title": "הגדרות כלליות",
+          "fields": [
+            {
+              "displayValue": "4. פורום: תמונת הסלעים בשיר (שירה מודרנית: גאווה)",
+              "kind": "text",
+              "label": "שם הפורום",
+              "name": "name"
+            },
+            {
+              "displayValue": "5. נסו להסביר - מדוע דווקא הגעתו של כלב הים היא שעושה את ההבדל? האם מדובר בתהליך שחיקה איטי וההגעה של כלב הים היא בבחינת \"הקש ששבר את גב הגמל\" או שמדובר בפעולה שונה באופן מהותי ומובחן ממה שקרה עד עכשיו, והיא שגורמת לשבר? ואולי שתי האפשרויות יכולות להתקיים זו לצד זו? או שיש לכם הצעות נוספות? הביעו דעתכם והגיבו זה לזה.",
+              "kind": "editor",
+              "label": "תיאור",
+              "name": "introeditor[text]"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+              "name": "showdescription"
+            },
+            {
+              "displayValue": "פורום רגיל לשימוש כללי",
+              "kind": "select",
+              "label": "סוג הפורום",
+              "name": "type"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+              "name": "coursecontentnotification"
+            }
+          ]
+        },
+        {
+          "title": "עד לתאריך",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "duedate[enabled]",
+              "name": "duedate[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "duedate[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "duedate[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "duedate[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "duedate[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "duedate[day]"
+            }
+          ]
+        },
+        {
+          "title": "מועד הגשה סופי",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "cutoffdate[enabled]",
+              "name": "cutoffdate[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "cutoffdate[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "cutoffdate[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "cutoffdate[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "cutoffdate[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "cutoffdate[day]"
+            }
+          ]
+        },
+        {
+          "title": "קבצים־מצורפים ומספר מילים",
+          "fields": [
+            {
+              "displayValue": "5 MB",
+              "kind": "select",
+              "label": "גודל מירבי לקובץ מצורף",
+              "name": "maxbytes"
+            },
+            {
+              "displayValue": "2",
+              "kind": "select",
+              "label": "מספר מירבי של צירוף קבצים",
+              "name": "maxattachments"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הצגת ספירת מילים",
+              "name": "displaywordcount"
+            }
+          ]
+        },
+        {
+          "title": "מנוי לעדכונים ומעקב־קריאה",
+          "fields": [
+            {
+              "displayValue": "מנוי ניתן לבחירה",
+              "kind": "select",
+              "label": "מצב המנוי",
+              "name": "forcesubscribe"
+            },
+            {
+              "displayValue": "לשיקול המשתמש",
+              "kind": "select",
+              "label": "הצגת הודעות שלא נקראו (מעקב קריאה)",
+              "name": "trackingtype"
+            }
+          ]
+        },
+        {
+          "title": "נעילת דיונים",
+          "fields": [
+            {
+              "displayValue": "לא ניתן לנעול דיונים",
+              "kind": "select",
+              "label": "נעילת דיון לאחר תקופת זמן של אי פעילות",
+              "name": "lockdiscussionafter"
+            }
+          ]
+        },
+        {
+          "title": "סף־חסימה לפרסום הודעות חדשות",
+          "fields": [
+            {
+              "displayValue": "ללא חסימה",
+              "kind": "select",
+              "label": "תקופת הזמן לפני החסימה",
+              "name": "blockperiod"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "סף־חסימה לפרסום הודעות חדשות",
+              "name": "blockafter"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "סף־פרסום הודעות, לפני תצוגת אזהרת \"הנך מתקרב לסף פרסום מירבי\"",
+              "name": "warnafter"
+            }
+          ]
+        },
+        {
+          "title": "ציון",
+          "fields": [
+            {
+              "displayValue": "ללא",
+              "kind": "select",
+              "label": "סוג",
+              "name": "grade_forum[modgrade_type]"
+            },
+            {
+              "displayValue": "Default competence scale",
+              "kind": "select",
+              "label": "מדרגת־הערכה",
+              "name": "grade_forum[modgrade_scale]"
+            },
+            {
+              "displayValue": "100",
+              "kind": "text",
+              "label": "ניקוד מירבי",
+              "name": "grade_forum[modgrade_point]"
+            }
+          ]
+        },
+        {
+          "title": "ציון כולל לפורום",
+          "fields": [
+            {
+              "displayValue": "ציון מספרי או מדרגת־הערכה",
+              "kind": "select",
+              "label": "שיטת מתן ציון",
+              "name": "advancedgradingmethod_forum"
+            },
+            {
+              "displayValue": "קורס",
+              "kind": "select",
+              "label": "שיוך פעילות זו לקטגוריית ציון",
+              "name": "gradecat_forum"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "ציון \"עובר\"",
+              "name": "gradepass_forum"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "select",
+              "label": "הגדרות ברירת־מחדל עבור \"שליחת התראות לסטודנטים\"",
+              "name": "grade_forum_notify"
+            }
+          ]
+        },
+        {
+          "title": "דרוגים",
+          "fields": [
+            {
+              "displayValue": "ללא דירוג (או ניקוד)",
+              "kind": "select",
+              "label": "סוג צבירה",
+              "name": "assessed"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "ניתן לדרג פריטים בטווח התאריכים הבא, בלבד:",
+              "name": "ratingtime"
+            },
+            {
+              "displayValue": "קורס",
+              "kind": "select",
+              "label": "שיוך פעילות זו לקטגוריית ציון",
+              "name": "gradecat"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "ציון \"עובר\"",
+              "name": "gradepass"
+            }
+          ]
+        },
+        {
+          "title": "מדרגת־הערכה",
+          "fields": [
+            {
+              "displayValue": "ניקוד",
+              "kind": "select",
+              "label": "סוג",
+              "name": "scale[modgrade_type]"
+            },
+            {
+              "displayValue": "Default competence scale",
+              "kind": "select",
+              "label": "מדרגת־הערכה",
+              "name": "scale[modgrade_scale]"
+            },
+            {
+              "displayValue": "100",
+              "kind": "text",
+              "label": "ניקוד מירבי",
+              "name": "scale[modgrade_point]"
+            }
+          ]
+        },
+        {
+          "title": "מתאריך",
+          "fields": [
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "assesstimestart[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "assesstimestart[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "assesstimestart[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "assesstimestart[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "assesstimestart[day]"
+            }
+          ]
+        },
+        {
+          "title": "עד תאריך",
+          "fields": [
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "assesstimefinish[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "assesstimefinish[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "assesstimefinish[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "assesstimefinish[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "assesstimefinish[day]"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות רכיב כלליות",
+          "fields": [
+            {
+              "displayValue": "זמין לסטודנטים, אך אינו מוצג בעמוד הראשי של הקורס",
+              "kind": "select",
+              "label": "זמינות",
+              "name": "visible"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+              "name": "cmidnumber"
+            },
+            {
+              "displayValue": "בררת־מחדל (מערכתית)",
+              "kind": "select",
+              "label": "שפת ממשק",
+              "name": "lang"
+            },
+            {
+              "displayValue": "אין קבוצות",
+              "kind": "select",
+              "label": "מצב קבוצה",
+              "name": "groupmode"
+            },
+            {
+              "displayValue": "אין",
+              "kind": "select",
+              "label": "אוסף קבוצות",
+              "name": "groupingid"
+            }
+          ]
+        },
+        {
+          "title": "הגבלת גישה",
+          "fields": [
+            {
+              "displayValue": "ריק",
+              "kind": "editor",
+              "label": "הגבלות גישה",
+              "name": "availabilityconditionsjson"
+            }
+          ]
+        },
+        {
+          "title": "תנאים להשלמת פעילות",
+          "fields": [
+            {
+              "displayValue": "2",
+              "kind": "boolean",
+              "label": "מעקב השלמה",
+              "name": "completion"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "תלמידים חייבים לצפות בפעילות זו בכדי להשלים אותה",
+              "name": "completionview"
+            },
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "completionpostsenabled",
+              "name": "completionpostsenabled"
+            },
+            {
+              "displayValue": "1",
+              "kind": "text",
+              "label": "completionposts",
+              "name": "completionposts"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completiondiscussionsenabled",
+              "name": "completiondiscussionsenabled"
+            },
+            {
+              "displayValue": "1",
+              "kind": "text",
+              "label": "completiondiscussions",
+              "name": "completiondiscussions"
+            },
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "completionrepliesenabled",
+              "name": "completionrepliesenabled"
+            },
+            {
+              "displayValue": "1",
+              "kind": "text",
+              "label": "completionreplies",
+              "name": "completionreplies"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionusegrade",
+              "name": "completionusegrade"
+            },
+            {
+              "displayValue": "Rating",
+              "kind": "select",
+              "label": "completiongradeitemnumber",
+              "name": "completiongradeitemnumber"
+            },
+            {
+              "displayValue": "0",
+              "kind": "boolean",
+              "label": "completionpassgrade",
+              "name": "completionpassgrade"
+            }
+          ]
+        },
+        {
+          "title": "מועד השלמה",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionexpected[enabled]",
+              "name": "completionexpected[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "completionexpected[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "completionexpected[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "completionexpected[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "completionexpected[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "completionexpected[day]"
+            }
+          ]
+        },
+        {
+          "title": "תגים",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "תגים",
+              "name": "tags[]"
+            }
+          ]
+        },
+        {
+          "title": "מיומנויות",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "מיומנויות בקורס",
+              "name": "competencies[]"
+            },
+            {
+              "displayValue": "לא נדרשת אף פעולה",
+              "kind": "select",
+              "label": "בעת השלמת פעילות:",
+              "name": "competency_rule"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "Override existing competency grade when completed.",
+              "name": "override_grade"
+            }
+          ]
+        }
+      ],
+      "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1823114&return=1",
+      "sourceUrl": "https://artzi.lms.education.gov.il/mod/forum/view.php?id=1823114"
+    },
+    "stickynotes": {
+      "cmid": "1839199",
+      "courseId": "16829",
+      "fieldCount": 45,
+      "inspectedAt": "2026-08-18T04:50:37.028Z",
+      "maxGrade": null,
+      "moduleKind": "stickynotes",
+      "moduleLabel": "לוח פתקים",
+      "moduleName": "stickynotes",
+      "name": "1. לוח פתקים: מה הכינוי שלך (חיזו בטטה)",
+      "sections": [
+        {
+          "title": "הגדרות כלליות",
+          "fields": [
+            {
+              "displayValue": "1. לוח פתקים: מה הכינוי שלך (חיזו בטטה)",
+              "kind": "text",
+              "label": "שם הפעילות",
+              "name": "name"
+            },
+            {
+              "displayValue": "1. לשימוש בכינויים עבור אנשים שונים, בהקשרים שונים, יכול להיות משמעות חיובית או שלילית חשבו על מישהו אותו אתם מכירים, הנקרא בכינוי כלשהו, והסבירו האם עבור אותו אדם השימוש בכינוי הוא חיובי או שלילי? הציגו את תשובתכם בפתק כחול אם הכינוי הוא חיובי, ובפתק צהוב אם הכינוי שלילי. לאחר מענה יש לחזור ללשונית השיעור",
+              "kind": "editor",
+              "label": "הנחיה לפעילות",
+              "name": "introeditor[text]"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+              "name": "showdescription"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+              "name": "coursecontentnotification"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות פתקים",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הגבלת פתקים",
+              "name": "limitstickynotes"
+            },
+            {
+              "displayValue": "0",
+              "kind": "text",
+              "label": "מספר פתקים לכל משתמש",
+              "name": "maxstickynotes"
+            },
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "הצגת שמות כותבי הפתקים",
+              "name": "viewauthor"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "תלמידים יכולים להזיז כל פתק",
+              "name": "moveallnotes"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "תלמידים צופים בכל הפתקים בפעילות",
+              "name": "seeallnotes"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "סיבוב פתק",
+              "name": "rotate"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות הצבעות",
+          "fields": [
+            {
+              "displayValue": "ללא הצבעות",
+              "kind": "select",
+              "label": "סוג הצבעה",
+              "name": "votes"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הגבלת הצבעות",
+              "name": "limitvotes"
+            },
+            {
+              "displayValue": "1",
+              "kind": "select",
+              "label": "מספר הצבעות מרבי",
+              "name": "maxlimitvotes"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות צבעים",
+          "fields": [
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "המשתמש בוחר את צבע הפתק",
+              "name": "colors"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת צבעים בפעילות",
+              "name": "displaystickycaption"
+            },
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "צבע 1",
+              "name": "color1"
+            },
+            {
+              "displayValue": "כינוי שלילי",
+              "kind": "text",
+              "label": "מזהה עבור צבע 1",
+              "name": "color1_meaning"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "צבע 2",
+              "name": "color2"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "מזהה עבור צבע 2",
+              "name": "color2_meaning"
+            },
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "צבע 3",
+              "name": "color3"
+            },
+            {
+              "displayValue": "כינוי חיובי",
+              "kind": "text",
+              "label": "מזהה עבור צבע 3",
+              "name": "color3_meaning"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "צבע 4",
+              "name": "color4"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "מזהה עבור צבע 4",
+              "name": "color4_meaning"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "צבע 5",
+              "name": "color5"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "מזהה עבור צבע 5",
+              "name": "color5_meaning"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "צבע 6",
+              "name": "color6"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "מזהה עבור צבע 6",
+              "name": "color6_meaning"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות רכיב כלליות",
+          "fields": [
+            {
+              "displayValue": "זמין לסטודנטים, אך אינו מוצג בעמוד הראשי של הקורס",
+              "kind": "select",
+              "label": "זמינות",
+              "name": "visible"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+              "name": "cmidnumber"
+            },
+            {
+              "displayValue": "בררת־מחדל (מערכתית)",
+              "kind": "select",
+              "label": "שפת ממשק",
+              "name": "lang"
+            }
+          ]
+        },
+        {
+          "title": "הגבלת גישה",
+          "fields": [
+            {
+              "displayValue": "ריק",
+              "kind": "editor",
+              "label": "הגבלות גישה",
+              "name": "availabilityconditionsjson"
+            }
+          ]
+        },
+        {
+          "title": "תנאים להשלמת פעילות",
+          "fields": [
+            {
+              "displayValue": "2",
+              "kind": "boolean",
+              "label": "מעקב השלמה",
+              "name": "completion"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "תלמידים חייבים לצפות בפעילות זו בכדי להשלים אותה",
+              "name": "completionview"
+            }
+          ]
+        },
+        {
+          "title": "פתקים נדרשים",
+          "fields": [
+            {
+              "displayValue": "כן",
+              "kind": "boolean",
+              "label": "completionstickynotesenabled",
+              "name": "completionstickynotesenabled"
+            },
+            {
+              "displayValue": "1",
+              "kind": "text",
+              "label": "completionstickynotes",
+              "name": "completionstickynotes"
+            }
+          ]
+        },
+        {
+          "title": "מועד השלמה",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionexpected[enabled]",
+              "name": "completionexpected[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "completionexpected[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "completionexpected[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "completionexpected[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "completionexpected[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "completionexpected[day]"
+            }
+          ]
+        },
+        {
+          "title": "תגים",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "תגים",
+              "name": "tags[]"
+            }
+          ]
+        },
+        {
+          "title": "מיומנויות",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "מיומנויות בקורס",
+              "name": "competencies[]"
+            },
+            {
+              "displayValue": "לא נדרשת אף פעולה",
+              "kind": "select",
+              "label": "בעת השלמת פעילות:",
+              "name": "competency_rule"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "Override existing competency grade when completed.",
+              "name": "override_grade"
+            }
+          ]
+        }
+      ],
+      "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1839199&return=1",
+      "sourceUrl": "https://artzi.lms.education.gov.il/mod/stickynotes/view.php?id=1839199"
+    },
+    "wordcloud": {
+      "cmid": "1822888",
+      "courseId": "16829",
+      "fieldCount": 36,
+      "inspectedAt": "2026-08-18T04:50:39.746Z",
+      "maxGrade": null,
+      "moduleKind": "wordcloud",
+      "moduleLabel": "ענן מילים",
+      "moduleName": "wordcloud",
+      "name": "2. ענן מילים: בין יהירות לענוה (שירה מודרנית: גאווה)",
+      "sections": [
+        {
+          "title": "הגדרות כלליות",
+          "fields": [
+            {
+              "displayValue": "2. ענן מילים: בין יהירות לענוה (שירה מודרנית: גאווה)",
+              "kind": "text",
+              "label": "שם פעילות ענן מילים",
+              "name": "name"
+            },
+            {
+              "displayValue": "1. הכותרת של השיר היא גאווה.לפניכם ההגדרה המילונית של גאווה:גַּאֲוָה - יְהִירוּת, הִתְרַבְרְבוּת, הִתְנַשְּׂאוּת.איזו מילה לדעתכם, מנוגדת למילים אלה? לאחר מענה יש לחזור לשיעור",
+              "kind": "editor",
+              "label": "הנחיה לפעילות",
+              "name": "introeditor[text]"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "הצגת ההנחייה בעמוד הראשי של מרחב־הלימוד",
+              "name": "showdescription"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "שליחת הודעה כאשר מתבצע עדכון תוכן",
+              "name": "coursecontentnotification"
+            }
+          ]
+        },
+        {
+          "title": "ערכת צבעים",
+          "fields": [
+            {
+              "displayValue": "0",
+              "kind": "boolean",
+              "label": "usemonocolor",
+              "name": "usemonocolor"
+            }
+          ]
+        },
+        {
+          "title": "צבע בסיסי",
+          "fields": [
+            {
+              "displayValue": "1",
+              "kind": "boolean",
+              "label": "monocolor",
+              "name": "monocolor"
+            }
+          ]
+        },
+        {
+          "title": "מראה",
+          "fields": [
+            {
+              "displayValue": "000000",
+              "kind": "text",
+              "label": "צבע מותאם אישית",
+              "name": "monocolorhex"
+            }
+          ]
+        },
+        {
+          "title": "אפשרות הגשות מ",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "timeopen[enabled]",
+              "name": "timeopen[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "timeopen[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "timeopen[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "timeopen[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "timeopen[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "timeopen[day]"
+            }
+          ]
+        },
+        {
+          "title": "תאריך סיום",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "timeclose[enabled]",
+              "name": "timeclose[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "timeclose[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "timeclose[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "timeclose[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "timeclose[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "timeclose[day]"
+            }
+          ]
+        },
+        {
+          "title": "זמינות",
+          "fields": [
+            {
+              "displayValue": "בכל עת",
+              "kind": "select",
+              "label": "נראות המילים שהוגשו",
+              "name": "visibility"
+            }
+          ]
+        },
+        {
+          "title": "הגדרות רכיב כלליות",
+          "fields": [
+            {
+              "displayValue": "זמין לסטודנטים, אך אינו מוצג בעמוד הראשי של הקורס",
+              "kind": "select",
+              "label": "זמינות",
+              "name": "visible"
+            },
+            {
+              "displayValue": "ריק",
+              "kind": "text",
+              "label": "קוד זיהוי יחודי (לצורך חישוב ציון)",
+              "name": "cmidnumber"
+            },
+            {
+              "displayValue": "בררת־מחדל (מערכתית)",
+              "kind": "select",
+              "label": "שפת ממשק",
+              "name": "lang"
+            },
+            {
+              "displayValue": "אין קבוצות",
+              "kind": "select",
+              "label": "מצב קבוצה",
+              "name": "groupmode"
+            },
+            {
+              "displayValue": "אין",
+              "kind": "select",
+              "label": "אוסף קבוצות",
+              "name": "groupingid"
+            }
+          ]
+        },
+        {
+          "title": "הגבלת גישה",
+          "fields": [
+            {
+              "displayValue": "ריק",
+              "kind": "editor",
+              "label": "הגבלות גישה",
+              "name": "availabilityconditionsjson"
+            }
+          ]
+        },
+        {
+          "title": "מועד השלמה",
+          "fields": [
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "completionexpected[enabled]",
+              "name": "completionexpected[enabled]"
+            },
+            {
+              "displayValue": "50",
+              "kind": "date",
+              "label": "דקה",
+              "name": "completionexpected[minute]"
+            },
+            {
+              "displayValue": "07",
+              "kind": "date",
+              "label": "שעה",
+              "name": "completionexpected[hour]"
+            },
+            {
+              "displayValue": "2026",
+              "kind": "date",
+              "label": "שנה",
+              "name": "completionexpected[year]"
+            },
+            {
+              "displayValue": "אוגוסט",
+              "kind": "date",
+              "label": "חודש",
+              "name": "completionexpected[month]"
+            },
+            {
+              "displayValue": "18",
+              "kind": "date",
+              "label": "יום",
+              "name": "completionexpected[day]"
+            }
+          ]
+        },
+        {
+          "title": "תגים",
+          "fields": [
+            {
+              "displayValue": "multilang",
+              "kind": "select",
+              "label": "תגים",
+              "name": "tags[]"
+            }
+          ]
+        },
+        {
+          "title": "מיומנויות",
+          "fields": [
+            {
+              "displayValue": "לא נבחר",
+              "kind": "select",
+              "label": "מיומנויות בקורס",
+              "name": "competencies[]"
+            },
+            {
+              "displayValue": "לא נדרשת אף פעולה",
+              "kind": "select",
+              "label": "בעת השלמת פעילות:",
+              "name": "competency_rule"
+            },
+            {
+              "displayValue": "לא",
+              "kind": "boolean",
+              "label": "Override existing competency grade when completed.",
+              "name": "override_grade"
+            }
+          ]
+        }
+      ],
+      "settingsUrl": "https://artzi.lms.education.gov.il/course/modedit.php?update=1822888&return=1",
+      "sourceUrl": "https://artzi.lms.education.gov.il/mod/wordcloud/view.php?id=1822888"
+    }
+  },
+  "version": 1
+}
